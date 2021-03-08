@@ -2,6 +2,49 @@ The Hexidecrubrometer is a block that displays the amount of redstone power bein
 
 ![An unpowered Hexidecrubrometer, displaying 0 on its front face](https://cubicinterpolation.net/images/morered/hexidecrubrometer.png)
 
+| Contents
+| ---
+| <ol><li>[Usage](#1-Usage)</li><li>[Crafting](#2-Crafting)</li><li>[Data](#3-Data)</ol>
+
+# Usage
+
 The hexidecrubrometer displays the redstone power or comparator output of the block behind it, whichever is higher.
 
+When the hexidecrubrometer blockitem is used to place a block into the world, the block will be placed with its display face facing toward the player.
+
 ![Hexidecrubrometers being used to measure redstone power and chest fullness](https://cubicinterpolation.net/images/morered/hexidecrubrometer_uses.png)
+
+# Crafting
+| Recipe Type | Ingredients | Output | Example
+| --- | - | - | -
+| [Gatecrafting](https://github.com/Commoble/morered/wiki/Gatecrafting_Plinth) | <ul><li>8x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone_Plate)</li><li>9x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>4x [Nether Quartz](https://minecraft.gamepedia.com/Nether_Quartz)</li></ul> | 1x Hexidecrubrometer | ![Hexidecrubrometer Recipe](https://cubicinterpolation.net/images/morered/recipes/hexidecrubrometer_recipe.png)
+
+# Data
+
+| Block | Block/Item ID | Localization Key
+| --- | - | -
+| Hexidecrubrometer | `morered:hexidecrubrometer` | `block.morered.hexidecrubrometer`
+
+| Block Properties | Value
+| --- | -
+| Map Color | Red
+| Blast Resistance | 5.0
+| Hardness | 2.0
+| Light Output | 0
+| Solid | Yes
+| Tool Required | No
+| Flammable | No
+
+| Item Properties | Value
+| --- | -
+| Stack Limit | 64
+
+| Blockstate Properties | Values
+| --- | -
+| `power` | `[0, 15]`
+| `face` | `{"floor", "wall", "ceiling"}`
+| `rotation` | `{"north", "south", "west", "east"}`
+
+| Block Tags
+| ---
+| None
