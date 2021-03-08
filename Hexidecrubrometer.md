@@ -4,9 +4,17 @@ The Hexidecrubrometer is a block that displays the amount of redstone power bein
 
 | Contents
 | ---
-| <ol><li>[Usage](#usage)</li><li>[Crafting](#crafting)</li><li>[Data](#data)</li><li>[History](#history)</li></ol>
+| <ol><li>[Obtaining](#obtaining)<ol><li>[Crafting Recipe](#crafting-recipe)</li></ol></li><li>[Usage](#usage)</li><li>[Data](#data)</li><li>[History](#history)</li></ol>
 
-# Usage
+## Obtaining
+
+### Crafting Recipe
+
+| Recipe Type | Ingredients | Output | Example
+| --- | - | - | -
+| [Gatecrafting](https://github.com/Commoble/morered/wiki/Gatecrafting_Plinth) | <ul><li>8x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone_Plate)</li><li>9x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>4x [Nether Quartz](https://minecraft.gamepedia.com/Nether_Quartz)</li></ul> | 1x Hexidecrubrometer | ![Hexidecrubrometer Recipe](https://cubicinterpolation.net/images/morered/recipes/hexidecrubrometer_recipe.png)
+
+## Usage
 
 The hexidecrubrometer displays the redstone power or comparator output of the block behind it, whichever is higher.
 
@@ -14,12 +22,7 @@ When the hexidecrubrometer blockitem is used to place a block into the world, th
 
 ![Hexidecrubrometers being used to measure redstone power and chest fullness](https://cubicinterpolation.net/images/morered/hexidecrubrometer_uses.png)
 
-# Crafting
-| Recipe Type | Ingredients | Output | Example
-| --- | - | - | -
-| [Gatecrafting](https://github.com/Commoble/morered/wiki/Gatecrafting_Plinth) | <ul><li>8x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone_Plate)</li><li>9x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>4x [Nether Quartz](https://minecraft.gamepedia.com/Nether_Quartz)</li></ul> | 1x Hexidecrubrometer | ![Hexidecrubrometer Recipe](https://cubicinterpolation.net/images/morered/recipes/hexidecrubrometer_recipe.png)
-
-# Data
+## Data
 
 | Block | Block/Item ID | Localization Key
 | --- | - | -
@@ -49,7 +52,7 @@ When the hexidecrubrometer blockitem is used to place a block into the world, th
 | ---
 | None
 
-# History
+## History
 | Version | Changelog
 | --- | -
 | 1.16.3-2.0.0.0 | Added to game
