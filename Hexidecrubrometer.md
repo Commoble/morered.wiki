@@ -4,7 +4,7 @@ The Hexidecrubrometer is a block that displays the amount of redstone power bein
 
 | Contents
 | ---
-| <ol><li>[Usage](#1-Usage)</li><li>[Crafting](#2-Crafting)</li><li>[Data](#3-Data)</ol>
+| <ol><li>[Usage](#usage)</li><li>[Crafting](#crafting)</li><li>[Data](#data)</ol>
 
 # Usage
 
