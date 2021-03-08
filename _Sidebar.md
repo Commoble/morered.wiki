@@ -2,6 +2,10 @@
 * Blocks
 * Items
 
+# Configuration
+* Client Config
+* Server Config
+
 # For Pack Devs
 * Recipe Types
 * Ingredient Types
