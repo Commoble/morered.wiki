@@ -6,10 +6,10 @@
 * Client Config
 * Server Config
 
-# For Pack Devs
+# Pack Development
 * Recipe Types
 * Ingredient Types
 * Tags
 
-# For Developers
+# Mod Development
 * API Reference
