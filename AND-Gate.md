@@ -1,4 +1,4 @@
-The AND Gate is a block that outputs maximum-strength redstone signal from its output side when all three of its input sides are receiving redstone power.
+The AND Gate is a block that outputs maximum-strength redstone power from its output side when all three of its input sides are receiving redstone power.
 
 ![AND Gate](https://cubicinterpolation.net/images/morered/and_gate.png)
 
