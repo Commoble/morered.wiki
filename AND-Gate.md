@@ -56,9 +56,12 @@ When all three input sides of the AND Gate are receiving redstone power, the AND
 
 | Blockstate Properties | Values
 | --- | -
-| `power` | `[0, 15]`
 | `facing` | `{"down", "up", "north", "south", "west", "east"}`
-| `rotation` | [0,3]
+| `rotation` | `[0,3]`
+| `input_a` | `{false, true}`
+| `input_b` | `{false, true}`
+| `input_c` | `{false, true}`
+* The Input A, B, and C properties indicate whether the block is receiving power from the input sides located 90, 180, and 270 degrees from the output side while looking at the top of the block, respectively.
 
 | Block Tags
 | ---
@@ -67,6 +70,10 @@ When all three input sides of the AND Gate are receiving redstone power, the AND
 | Item Tags
 | ---
 | None
+
+| Tint Index | Tint Value
+| --- | -
+| 1+ | [See Logic Plate Tintindexes](https://github.com/Commoble/morered/wiki/Tintindexes#Logic-Plates)
 
 ## History
 | Version | Changelog
