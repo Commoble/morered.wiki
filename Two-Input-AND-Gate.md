@@ -78,4 +78,4 @@ While both of its two input sides are receiving redstone power, the Two Input AN
 | Version | Changelog
 | --- | -
 | 1.16.3-2.0.0.0 | More Red recipes now use tag ingredients instead of specific items in more places
-| 1.0.0.0 | Added to game
+| 1.15.2-1.0.1.0 | Added two-input AND and NAND gates from porl! Many thanks to porl.
