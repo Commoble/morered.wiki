@@ -31,12 +31,18 @@ When the hexidecrubrometer blockitem is used to place a block into the world, th
 | Block Properties | Value
 | --- | -
 | Map Color | Red
+| Blocks Movement | Yes
+| Flammable | No
+| Liquid | No
+| Opaque | Yes
+| Replaceable | No
+| Solid | Yes
 | Blast Resistance | 5.0
 | Hardness | 2.0
 | Light Output | 0
-| Solid | Yes
 | Tool Required | No
 | Flammable | No
+| Piston Reaction | Pushable
 | Render Type | Solid
 
 | Item Properties | Value
