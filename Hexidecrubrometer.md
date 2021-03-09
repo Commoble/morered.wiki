@@ -40,7 +40,7 @@ When the hexidecrubrometer blockitem is used to place a block into the world, th
 | Blast Resistance | 5.0
 | Hardness | 2.0
 | Light Output | 0
-| Tool Required | No
+| Tool Required | Pickaxe
 | Flammable | No
 | Piston Reaction | Pushable
 | Render Type | Solid
