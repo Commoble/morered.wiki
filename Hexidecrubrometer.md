@@ -53,6 +53,10 @@ When the hexidecrubrometer blockitem is used to place a block into the world, th
 | ---
 | None
 
+| Item Tags
+| ---
+| None
+
 ## History
 | Version | Changelog
 | --- | -
