@@ -29,14 +29,15 @@
   * [Redwire Spool](https://github.com/Commoble/morered/wiki/Redwire-Spool)
 
 # Configuration
-* Client Config
-* Server Config
+* [Client Config](https://github.com/Commoble/morered/wiki/Client-Config)
+* [Server Config](https://github.com/Commoble/morered/wiki/Server-Config)
 
 # Pack Development
-* Recipe Types
-* Ingredient Types
-* Model Loaders
-* Tags
+* [Ingredient Types](https://github.com/Commoble/morered/wiki/Ingredient-Types)
+* [Model Loaders](https://github.com/Commoble/morered/wiki/Model-Loaders)
+* [Recipe Types](https://github.com/Commoble/morered/wiki/Recipe-Types)
+* [Tags](https://github.com/Commoble/morered/wiki/Tags)
+* [Tintindexes](https://github.com/Commoble/morered/wiki/Tintindexes)
 
 # Mod Development
-* API Reference
+* [API Reference](https://github.com/Commoble/morered/wiki/API-Reference)
