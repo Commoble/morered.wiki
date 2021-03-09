@@ -37,6 +37,7 @@ When the hexidecrubrometer blockitem is used to place a block into the world, th
 | Solid | Yes
 | Tool Required | No
 | Flammable | No
+| Render Type | Solid
 
 | Item Properties | Value
 | --- | -
