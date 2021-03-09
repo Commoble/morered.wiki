@@ -173,4 +173,5 @@ Stone Plates are primarily used as ingredients for making logic gates; they can 
 ## History
 | Version | Changelog
 | --- | -
+| 1.16.5-2.1.0.0 | Regular Stone Plates can now be mined faster with a pickaxe
 | 1.0.0.0 | Added to game
