@@ -2,9 +2,13 @@ Tintindexes are used in minecraft's [model json format](https://minecraft.gamepe
 
 More Red uses several custom tinting functions for several of its blocks.
 
+| Contents
+| ---
+| <ol><li>[Logic Plates](#logic-plates)</li><li>[Red Alloy Wire](#red-alloy-wire)</li><li>[Redwire Posts](#redwire-posts)</li></ol>
+
 ## Logic Plates
 
-Logic plate blocks use a tinting function that tints different overlays of the model based on their blockstate properties. These blocks have three blockstate properties, `input_a`, input_b`, and input_c`, representing whether the given input sides (located 90, 180, and 270 degrees clockwise from the output side, respectively, while observing the top of the block) are receiving power. Logic plates with two inputs generally only use inputs A and C, while logic plates with one inputs generally only use input B.
+Logic plate blocks use a tinting function that tints different overlays of the model based on their blockstate properties. These blocks have three blockstate properties, `input_a`, `input_b`, and `input_c`, representing whether the given input sides (located 90, 180, and 270 degrees clockwise from the output side, respectively, while observing the top of the block) are receiving power. Logic plates with two inputs generally only use inputs A and C, while logic plates with one inputs generally only use input B.
 
 ![Image identifying the sides of a logic plate](https://cubicinterpolation.net/images/morered/sides.png)
 
@@ -56,3 +60,55 @@ The following blocks and items use this tinting function:
   * [Two Input NAND Gate](https://github.com/Commoble/morered/wiki/Two-Input-NAND-Gate)
   * [XNOR Gate](https://github.com/Commoble/morered/wiki/XNOR-Gate)
   * [XOR Gate](https://github.com/Commoble/morered/wiki/XOR-Gate)
+
+## Red Alloy Wire
+[Red Alloy Wires](https://github.com/Commoble/morered/wiki/Red-Alloy-Wire) tint different sections of their model to represent how much redstone power that segment of the wire is currently charged with.
+
+![Image displaying lit and unlit red alloy wire](https://cubicinterpolation.net/images/morered/red_alloy_wire_lit_unlit.png)
+
+As the wires' json models are used to generate many baked models in different orientations, the [Rotate Tints](https://github.com/Commoble/morered/wiki/Model-Loaders#rotate-tints) model loader is used to denote which segment of the wire the original model json's quads belong to (so that it can be determined which segment of the block entity to check the power of when tinting the block).
+
+For the block, if the tintindex of a quad is less than 0 or greater than 18, then no tinting is applied to the quad's colors. If the tintindex is 0 (the tintindex used for particles), then the quad's colors are multiplied by the RGB color `#560000`.
+
+If the tint index is in the range [1,18] inclusive, then the quad's red channel is multiplied by a hexidecimal color in the range [`#56`, `#FF`], and the quad's green and blue channels are multiplied by 0. If the tint index is in the range [1,6] inclusive, then the color depends on the power stored in the wire block's block entity for the respective interior face (the quad is part of the wire segment attached in that direction). If the tint index is in the range [7,18] inclusive, then the color depends on the average of the power stored in two adjacent wire blocks (the quad is part of a convex edge connecting two wire blocks).
+
+| Tint Index | Wire Segment Type | Power Source
+| --- | - | -
+| -1 | N/A | Always On
+| 0 | Item and Particle | Always Off
+| 1 | Face | Down
+| 2 | Face | Up
+| 3 | Face | North
+| 4 | Face | South
+| 5 | Face | West
+| 6 | Face | East
+| 7 | Edge | Down and North
+| 8 | Edge | Down and South
+| 9 | Edge | Down and West
+| 10 | Edge | Down and East
+| 11 | Edge | Up and North
+| 12 | Edge | Up and South
+| 13 | Edge | Up and West
+| 14 | Edge | Up and East
+| 15 | Edge | North and West
+| 16 | Edge | North and East
+| 17 | Edge | South and West
+| 18 | Edge | South and East
+
+Because the wire model defined by the json is effectively copied and rotated into different positions by the wire model loader, only a small number of wire models need to be specified; these declare the tint index of the appropriate wire segment as depicted in the model json. Due to this, only tint indexes 1, 5, and 9 are currently used in the block model jsons.
+
+The red alloy wire's item uses the unlit `#560000` tint if the tintindex >= 0, and applies no tint otherwise.
+
+## Redwire Posts
+
+Redwire Posts and their items use a tinting function that applies only to tintindex 1; quads assigned tintindex 1 have their green and blue channels multiplied by 0, and their red channel multiplied by a hexidecimal color in the range `#56`, `#FF`, depending on the value of the `power` property of the rendered blockstate.
+
+![Image displaying lit and unlit redwire posts](https://cubicinterpolation.net/images/morered/redwire_posts_lit_unlit.png)
+
+The following blocks use this tinting function:
+
+* [Redwire Post](https://github.com/Commoble/morered/wiki/Redwire-Post)
+* [Redwire Post Plate](https://github.com/Commoble/morered/wiki/Redwire-Post-Plate)
+* [Redwire Post Relay Plate](https://github.com/Commoble/morered/wiki/Redwire-Post-Relay-Plate)
+
+The items of these blocks apply the tinting function as if the block was unpowered.
