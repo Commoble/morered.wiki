@@ -28,19 +28,19 @@ If the tintindex of the quad is 1 or greater, then that tintindex indicates whic
 | 8 | NOT C | !C
 | 9 | AND | A && B && C
 | 10 | NAND | !(A && B && C)
-| 11 | OR | A || B || C
-| 12 | NOR | !(A || B || C)
+| 11 | OR | A \|\| B \|\| C
+| 12 | NOR | !(A \|\| B \|\| C)
 | 13 | XOR AC | A != C
 | 14 | XNOR AC | A == C
 | 15 | MULTIPLEX | if B then C, else A
-| 16 | A NOR A NOR C | !(a || !(a || c))
-| 17 | C NOR A NOR C | !(c || !(a || C))
-| 18* | SET LATCH | `powered` state of latch is true
-| 19* | UNSET LATCH | `powered` state of latch is false
+| 16 | A NOR A NOR C | !(A \|\| !(A \|\| C))
+| 17 | C NOR A NOR C | !(C \|\| !(A \|\| C))
+| 18* | SET LATCH | `powered` && !C
+| 19* | UNSET LATCH | !`powered` && !A
 | 20 | AND 2 | A && C
 | 21 | NAND 2 | !(A && C)
 
-`*`SET LATCH and UNSET LATCH use the internal state of latches rather than the input states.
+`*`SET LATCH and UNSET LATCH use the internal state of latches in addition to the input states
 
 If the function evaluates to TRUE, then the quad's colors are not tinted. If the function evaluates to FALSE, then the quad's colors are multiplied by `#560000` (darkening the red and removing any green or blue).
 
