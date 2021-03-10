@@ -48,7 +48,7 @@ The latch has a primary output side, a secondary output side (opposite from the 
 | Tool Required | No
 | Flammable | No
 | Piston Reaction | Pushable
-| Render Type | Solid
+| Render Type | Cutout
 
 | Item Properties | Value
 | --- | -
