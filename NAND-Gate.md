@@ -48,7 +48,7 @@ While all three input sides of the NAND Gate are receiving redstone power, the N
 | Tool Required | No
 | Flammable | No
 | Piston Reaction | Pushable
-| Render Type | Solid
+| Render Type | Cutout
 
 | Item Properties | Value
 | --- | -
