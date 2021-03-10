@@ -48,7 +48,7 @@ While either of its two input sides are not receiving redstone power, the Two In
 | Tool Required | No
 | Flammable | No
 | Piston Reaction | Pushable
-| Render Type | Solid
+| Render Type | Cutout
 
 | Item Properties | Value
 | --- | -
