@@ -48,7 +48,7 @@ The multiplexer has three input sides, designated A, B, and C (the sides 90, 180
 | Tool Required | No
 | Flammable | No
 | Piston Reaction | Pushable
-| Render Type | Solid
+| Render Type | Cutout
 
 | Item Properties | Value
 | --- | -
