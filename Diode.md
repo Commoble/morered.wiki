@@ -48,7 +48,7 @@ While the input side of the diode is receiving power, the AND gate emits a maxim
 | Tool Required | No
 | Flammable | No
 | Piston Reaction | Pushable
-| Render Type | Solid
+| Render Type | Cutout
 
 | Item Properties | Value
 | --- | -
