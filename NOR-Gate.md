@@ -48,7 +48,7 @@ While none of its three input sides are receiving redstone power, the NOR Gate e
 | Tool Required | No
 | Flammable | No
 | Piston Reaction | Pushable
-| Render Type | Solid
+| Render Type | Cutout
 
 | Item Properties | Value
 | --- | -
