@@ -48,7 +48,7 @@ While one (but not both) of the XOR Gate's input sides is receiving power, the X
 | Tool Required | No
 | Flammable | No
 | Piston Reaction | Pushable
-| Render Type | Solid
+| Render Type | Cutout
 
 | Item Properties | Value
 | --- | -
