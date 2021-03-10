@@ -48,7 +48,7 @@ While both or neither of the XNOR Gate's input sides are receiving redstone powe
 | Tool Required | No
 | Flammable | No
 | Piston Reaction | Pushable
-| Render Type | Solid
+| Render Type | Cutout
 
 | Item Properties | Value
 | --- | -
