@@ -48,7 +48,7 @@ While any of the three input sides are powered, the OR Gate outputs maximum-stre
 | Tool Required | No
 | Flammable | No
 | Piston Reaction | Pushable
-| Render Type | Solid
+| Render Type | Cutout
 
 | Item Properties | Value
 | --- | -
