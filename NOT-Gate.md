@@ -48,7 +48,7 @@ While the input side of the NOT Gate is not receiving power, the NOT Gate emits 
 | Tool Required | No
 | Flammable | No
 | Piston Reaction | Pushable
-| Render Type | Solid
+| Render Type | Cutout
 
 | Item Properties | Value
 | --- | -
