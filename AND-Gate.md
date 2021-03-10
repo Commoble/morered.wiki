@@ -48,7 +48,7 @@ When all three input sides of the AND Gate are receiving redstone power, the AND
 | Tool Required | No
 | Flammable | No
 | Piston Reaction | Pushable
-| Render Type | Solid
+| Render Type | Cutout
 
 | Item Properties | Value
 | --- | -
