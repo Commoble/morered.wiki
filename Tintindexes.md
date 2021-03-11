@@ -4,7 +4,7 @@ More Red uses several custom tinting functions for several of its blocks.
 
 | Contents
 | ---
-| <ol><li>[Logic Plates](#logic-plates)</li><li>[Red Alloy Wire](#red-alloy-wire)</li><li>[Redwire Posts](#redwire-posts)</li></ol>
+| <ol><li>[Logic Plates](#logic-plates)</li><li>[Red Alloy Wire](#red-alloy-wire)</li><li>[Redwire Posts](#redwire-posts)</li><li>[History](#history)</li></ol>
 
 ## Logic Plates
 
@@ -112,3 +112,11 @@ The following blocks use this tinting function:
 * [Redwire Post Relay Plate](https://github.com/Commoble/morered/wiki/Redwire-Post-Relay-Plate)
 
 The items of these blocks apply the tinting function as if the block was unpowered.
+
+## History
+
+| Version | Changelog
+|---|-
+|1.16.5-2.1.0.0 | Added color tinting used by red alloy wires
+|1.15.2-1.0.1.0 | Added color tinting used by redwire posts
+|1.0.0.0 | Added color tinting used by logic plates
