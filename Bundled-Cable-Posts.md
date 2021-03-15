@@ -56,7 +56,7 @@ Like network cables, bundled cable posts emit channeled power on each of 16 chan
 | Tool Required | Pickaxe
 | Flammable | No
 | Piston Reaction | Pushable
-| Render Type | Cutout
+| Render Type | Solid (Bundled Cable Posts) / Cutout (Bundled Cable Relay Plates)
 
 | Item Properties | Value
 | --- | -
