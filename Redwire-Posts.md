@@ -66,8 +66,8 @@ Redwire Posts emit power to and receive power from other posts they are connecte
 | Opaque | No
 | Replaceable | No
 | Solid | No
-| Blast Resistance | 3.0
-| Hardness | 5.0
+| Blast Resistance | 5.0
+| Hardness | 2.0
 | Light Output | 0
 | Tool Required | Pickaxe
 | Flammable | No
