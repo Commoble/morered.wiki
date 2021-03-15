@@ -6,7 +6,7 @@ Redwire Posts, Redwire Post Plates, and Redwire Post Relay Plates are blocks tha
 
 | Contents
 | ---
-| <ol><li>[Obtaining](#obtaining)<ol><li>[Crafting Recipe](#crafting-recipe)<ol><li>[Red Alloy Wire](#red-alloy-wire)</li><li>[Redwire Post](#redwire-post)</li><li>[Redwire Post Plate](#redwire-post-plate)</li><li>[Redwire Post Relay Plate](#redwire-post-relay-plate)</li></ol></li></ol></li></li><li>[Usage](#usage)</li><li>[Data](#data)<ol><li>[Block Entity Data](#block-entity-data)</li></ol></li><li>[History](#history)</li></ol>
+| <ol><li>[Obtaining](#obtaining)<ol><li>[Crafting Recipe](#crafting-recipe)<ol><li>[Redwire Post](#redwire-post)</li><li>[Redwire Post Plate](#redwire-post-plate)</li><li>[Redwire Post Relay Plate](#redwire-post-relay-plate)</li></ol></li></ol></li></li><li>[Usage](#usage)</li><li>[Data](#data)<ol><li>[Block Entity Data](#block-entity-data)</li></ol></li><li>[History](#history)</li></ol>
 
 ## Obtaining
 
