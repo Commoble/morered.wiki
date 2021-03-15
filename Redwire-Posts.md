@@ -106,7 +106,7 @@ Redwire Posts emit power to and receive power from other posts they are connecte
 
 | Data Field | Format | Description
 | --- | - | -
-| `"connections"` | <ul><li>List of Block Positions </li><li>e.g. `[{X: 20, Y: 57, Z: -62}, {X: 20, Y: 57, Z: -59}]`</ul> | The block positions of the other posts this post is connected to
+| `"connections"` | <ul><li>List of Block Position Compounds </li><li>e.g. `[{X: 20, Y: 57, Z: -62}, {X: 20, Y: 57, Z: -59}]`</ul> | The block positions of the other posts this post is connected to
 
 ## History
 | Version | Changelog
