@@ -85,7 +85,7 @@ Like network cables, bundled cable posts emit channeled power on each of 16 chan
 
 | Data Field | Format | Description
 | --- | - | -
-| `"connections"` | <ul><li>List of Block Positions </li><li>e.g. `[{X: 20, Y: 57, Z: -62}, {X: 20, Y: 57, Z: -59}]`</ul> | The block positions of the other posts this post is connected to
+| `"connections"` | <ul><li>List of Block Position Compounds </li><li>e.g. `[{X: 20, Y: 57, Z: -62}, {X: 20, Y: 57, Z: -59}]`</ul> | The block positions of the other posts this post is connected to
 | `"power"` | Byte Array (16 values) | Array of the power value stored on each channel ([in wool color order](https://minecraft.gamepedia.com/Wool#ID)); each value has valid range [0,31].
 
 ## History
