@@ -72,7 +72,7 @@ Redwire Posts emit power to and receive power from other posts they are connecte
 | Tool Required | Pickaxe
 | Flammable | No
 | Piston Reaction | Pushable
-| Render Type | Cutout
+| Render Type | Solid (Redwire Posts) / Cutout (Redwire Post Plates, Redwire Post Relay Plates)
 
 | Item Properties | Value
 | --- | -
