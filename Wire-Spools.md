@@ -66,7 +66,7 @@ The blocks that the spools are allowed to connect are determined by block tags:
 
 | Data Field | Format | Description
 | --- | - | -
-| `"last_post_pos"` | Object with X, Y, and Z int fields | Position of the block the spool item is being used to form a connection for. When using the spool on a pair of blocks, this is set when the first block is activated, and cleared when the second block is activated (or when the player moves too far away from the first block).
+| `"last_post_pos"` | Compound with X, Y, and Z int fields | Position of the block the spool item is being used to form a connection for. When using the spool on a pair of blocks, this is set when the first block is activated, and cleared when the second block is activated (or when the player moves too far away from the first block).
 
 ## History
 | Version | Changelog
