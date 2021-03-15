@@ -34,6 +34,7 @@
 
 # Pack Development
 * [Ingredient Types](https://github.com/Commoble/morered/wiki/Ingredient-Types)
+* [Loot Table Utilities](https://github.com/Commoble/morered/wiki/Loot-Table-Utilities)
 * [Model Loaders](https://github.com/Commoble/morered/wiki/Model-Loaders)
 * [Recipe Types](https://github.com/Commoble/morered/wiki/Recipe-Types)
 * [Tags](https://github.com/Commoble/morered/wiki/Tags)
