@@ -20,7 +20,7 @@ Red Alloy Wires can be attached to solid faces of blocks; attaching a wire to a 
 
 Red Alloy Wires transmit redstone power between each other and adjacent blocks; each face-attached wire stores power separately, and emits power at a level of one less than the highest source of power that face is receiving.
 
-Red Alloy Wires use power values in a range of [0,31], effectively letting them transmit power across almost twice as many connections as redstone dust; standard redstone power is converted to expanded-range power and back by doubling or halving where appropriate. [Redwire Posts](https://github.com/Commoble/morered/wiki/Redwire-Posts) connected by [Redwire Spools](https://github.com/Commoble/morered/wiki/Redwire-Spools) are recommended for long-distance signal transmission.
+Red Alloy Wires use power values in a range of [0,31], effectively letting them transmit power across almost twice as many connections as redstone dust; standard redstone power is converted to expanded-range power and back by doubling or halving where appropriate. [Redwire Posts](https://github.com/Commoble/morered/wiki/Redwire-Posts) connected by [Redwire Spools](https://github.com/Commoble/morered/wiki/Wire-Spools) are recommended for long-distance signal transmission.
 
 ### Crafting Ingredient
 
