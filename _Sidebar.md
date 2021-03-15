@@ -1,7 +1,8 @@
 # Mod Content
 * Blocks
   * [AND Gate](https://github.com/Commoble/morered/wiki/AND-Gate)
-  * [Bundled Cable Posts](https://github.com/Commoble/morered/wiki/Bundled-Cable-Posts)
+  * [Bundled Cable Post](https://github.com/Commoble/morered/wiki/Bundled-Cable-Posts)
+  * [Bundled Cable Relay Plate](https://github.com/Commoble/morered/wiki/Bundled-Cable-Posts)
   * [Bundled Network Cable](https://github.com/Commoble/morered/wiki/Bundled-Network-Cable)
   * [Colored Network Cables](https://github.com/Commoble/morered/wiki/Colored-Network-Cables)
   * [Diode](https://github.com/Commoble/morered/wiki/Diode)
@@ -14,16 +15,18 @@
   * [NOT Gate](https://github.com/Commoble/morered/wiki/NOT-Gate)
   * [OR Gate](https://github.com/Commoble/morered/wiki/OR-Gate)
   * [Red Alloy Wire](https://github.com/Commoble/morered/wiki/Red-Alloy-Wire)
-  * [Redwire Posts](https://github.com/Commoble/morered/wiki/Redwire-Posts)
+  * [Redwire Post](https://github.com/Commoble/morered/wiki/Redwire-Posts)
+  * [Redwire Post Plate](https://github.com/Commoble/morered/wiki/Redwire-Posts)
+  * [Redwire Post Relay Plate](https://github.com/Commoble/morered/wiki/Redwire-Posts)
   * [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)
   * [Two Input AND Gate](https://github.com/Commoble/morered/wiki/Two-Input-AND-Gate)
   * [Two Input NAND Gate](https://github.com/Commoble/morered/wiki/Two-Input-NAND-Gate)
   * [XNOR Gate](https://github.com/Commoble/morered/wiki/XNOR-Gate)
   * [XOR Gate](https://github.com/Commoble/morered/wiki/XOR-Gate)
 * Items
-  * [Bundled Cable Spool](https://github.com/Commoble/morered/wiki/Bundled-Cable-Spool)
+  * [Redwire Spool](https://github.com/Commoble/morered/wiki/Wire-Spools)
   * [Red Alloy Ingot](https://github.com/Commoble/morered/wiki/Red-Alloy-Ingot)
-  * [Redwire Spool](https://github.com/Commoble/morered/wiki/Redwire-Spool)
+  * [Bundled Cable Spool](https://github.com/Commoble/morered/wiki/Wire-Spools)
 
 # Configuration
 * [Client Config](https://github.com/Commoble/morered/wiki/Client-Config)
