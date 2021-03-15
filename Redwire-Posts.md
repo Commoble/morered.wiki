@@ -1,4 +1,4 @@
-Redwire Posts, Redwire Post Plates, and Redwire Post Relay Plates are blocks that can be connected to each other via a [redwire spool](https://github.com/Commoble/morered/wiki/Redwire-Spool) to transmit redstone power to each other across long distances.
+Redwire Posts, Redwire Post Plates, and Redwire Post Relay Plates are blocks that can be connected to each other via a [Redwire Spool](https://github.com/Commoble/morered/wiki/Wire-Spools) to transmit redstone power to each other across long distances.
 
 | ![Redwire Posts](https://www.cubicinterpolation.net/images/morered/redwire_posts_lit_unlit.png)
 | ---
