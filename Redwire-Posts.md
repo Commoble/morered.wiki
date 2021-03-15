@@ -111,6 +111,6 @@ Redwire Posts emit power to and receive power from other posts they are connecte
 ## History
 | Version | Changelog
 | --- | -
-| 1.16.5-2.1.0.0 | <ul><li>Added "morered:redwire_posts" and "morered:bundled_cable_posts" block tags; added relevant blocks to these tags</li><li>Stopped redstone dust from forming connections to logic plates and redwire posts on sides where the block has no input or output</li></ul>
-| 1.16.3-2.0.0.0 | More Red recipes now use tag ingredients instead of specific items in more places
-| 1.15.2-1.0.1.0 | Added to game
+| 1.16.5-2.1.0.0 | <ul><li>Added "morered:redwire_posts" and "morered:bundled_cable_posts" block tags; added relevant blocks to these tags</li><li>Stopped redstone dust from forming connections to logic plates and redwire posts on sides where the block has no input or output</li><li>Fixed bug where redwire posts and redwire post relay plates weren't conducting power through solid blocks as intended</li></ul>
+| 1.16.3-2.0.0.0 | <ul><li>Renamed Redwire Posts to Redwire Post Relay Plates</li><li>Added Redwire Posts (without plates) and Redwire Post Plates (without connections to neighbors)</li><li>More Red recipes now use tag ingredients instead of specific items in more places</li><li>Trying to place a block where a redstone wire post wire is is now denied on the client in addition to the server (this will help prevent "phantom blocks" in high-latency situations)</li></ul>
+| 1.15.2-1.0.1.0 | Added Redwire Posts (later renamed to Redwire Post Relay Plates)
