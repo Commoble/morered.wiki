@@ -44,7 +44,8 @@ The blocks that the spools are allowed to connect are determined by block tags:
 
 | Item | Item ID | Localization Key
 | --- | - | -
-| Red Alloy Ingot | `morered:red_alloy_ingot` | `item.morered.red_alloy_ingot`
+| Redwire Spool | `morered:redwire_spool` | `item.morered.redwire_spool`
+| Bundled Cable Spool | `morered:bundled_cable_spool` | `item.morered.bundled_cable_spool`
 
 | Item Properties | Value
 | --- | -
