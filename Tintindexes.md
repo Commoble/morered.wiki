@@ -107,9 +107,9 @@ Redwire Posts and their items use a tinting function that applies only to tintin
 
 The following blocks use this tinting function:
 
-* [Redwire Post](https://github.com/Commoble/morered/wiki/Redwire-Post)
-* [Redwire Post Plate](https://github.com/Commoble/morered/wiki/Redwire-Post-Plate)
-* [Redwire Post Relay Plate](https://github.com/Commoble/morered/wiki/Redwire-Post-Relay-Plate)
+* [Redwire Post](https://github.com/Commoble/morered/wiki/Redwire-Posts)
+* [Redwire Post Plate](https://github.com/Commoble/morered/wiki/Redwire-Posts)
+* [Redwire Post Relay Plate](https://github.com/Commoble/morered/wiki/Redwire-Posts)
 
 The items of these blocks apply the tinting function as if the block was unpowered.
 
