@@ -1,4 +1,4 @@
-Colored Network Cable blocks can transmit redstone power along floors, walls, and ceilings, and around corners. They can connect to [Colored Network Cables](https://github.com/Commoble/morered/wiki/Red-Alloy-Wires) and [Bundled Network Cables](https://github.com/Commoble/morered/wiki/Bundled-Network_Cables), but not to Colored Network Cables of different colors.
+Colored Network Cable blocks can transmit redstone power along floors, walls, and ceilings, and around corners. They can connect to [Red Alloy Wires](https://github.com/Commoble/morered/wiki/Red-Alloy-Wires) and [Bundled Network Cables](https://github.com/Commoble/morered/wiki/Bundled-Network_Cables), but not to Colored Network Cables of different colors.
 
 ![Colored Network Cables](https://cubicinterpolation.net/images/morered/colored_network_cables.png)
 
