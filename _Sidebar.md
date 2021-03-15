@@ -1,8 +1,7 @@
 # Mod Content
 * Blocks
   * [AND Gate](https://github.com/Commoble/morered/wiki/AND-Gate)
-  * [Bundled Cable Post](https://github.com/Commoble/morered/wiki/Bundled-Cable-Post)
-  * [Bundled Cable Relay Plate](https://github.com/Commoble/morered/wiki/Bundled-Cable-Relay-Plate)
+  * [Bundled Cable Posts](https://github.com/Commoble/morered/wiki/Bundled-Cable-Posts)
   * [Bundled Network Cable](https://github.com/Commoble/morered/wiki/Bundled-Network-Cable)
   * [Colored Network Cables](https://github.com/Commoble/morered/wiki/Colored-Network-Cables)
   * [Diode](https://github.com/Commoble/morered/wiki/Diode)
@@ -15,9 +14,7 @@
   * [NOT Gate](https://github.com/Commoble/morered/wiki/NOT-Gate)
   * [OR Gate](https://github.com/Commoble/morered/wiki/OR-Gate)
   * [Red Alloy Wire](https://github.com/Commoble/morered/wiki/Red-Alloy-Wire)
-  * [Redwire Post](https://github.com/Commoble/morered/wiki/Redwire-Post)
-  * [Redwire Post Plate](https://github.com/Commoble/morered/wiki/Redwire-Post-Plate)
-  * [Redwire Post Relay Plate](https://github.com/Commoble/morered/wiki/Redwire-Post-Relay-Plate)
+  * [Redwire Posts](https://github.com/Commoble/morered/wiki/Redwire-Posts)
   * [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)
   * [Two Input AND Gate](https://github.com/Commoble/morered/wiki/Two-Input-AND-Gate)
   * [Two Input NAND Gate](https://github.com/Commoble/morered/wiki/Two-Input-NAND-Gate)
