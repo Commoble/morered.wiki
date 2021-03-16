@@ -1,4 +1,4 @@
-More Red adds several APIs for improving mod compatibility.
+More Red adds several APIs for adding additional mod compatibility.
 
 | Contents
 | ---
