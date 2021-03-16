@@ -4,8 +4,6 @@ More Red is a minecraft forge mod that adds numerous things related to redstone 
 
 Information on specific subjects is available via the sidebar.
 
-This wiki is currently under construction and not all content is documented yet.
-
 ---
 
 **Redstone logic gates can be placed in any orientation**
