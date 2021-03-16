@@ -16,7 +16,7 @@ This wiki is currently under construction and not all content is documented yet.
 
 **Previews of certain blocks are rendered to assist with orienting them**
 
-![Image of transparent preview of a logic gate plate about to be placed by a player](https://cubicinterpolation.net/images/morered/logic_plates.png)
+![Image of transparent preview of a logic gate plate about to be placed by a player](https://cubicinterpolation.net/images/morered/placement_preview.png)
 
 ---
 
