@@ -2,7 +2,7 @@ More Red is a minecraft forge mod that adds numerous things related to redstone 
 
 [Built jars are available on curseforge.]( https://www.curseforge.com/minecraft/mc-mods/more-red)
 
-Information on specific subjects is available via the sidebar and footbar.
+Information on specific subjects is available via the sidebar.
 
 This wiki is currently under construction and not all content is documented yet.
 
