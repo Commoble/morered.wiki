@@ -2,7 +2,7 @@ Wire Spools are items used to connect [Redwire Posts and Bundled Cable Posts](ht
 
 | Contents
 | ---
-| <ol><li>[Obtaining](#obtaining)<ol><li>[Crafting Recipes](#crafting-recipes)<ol><li>[Redwire Spool](#redwire-spool)</li><li>[Bundled Cable Spool](#bundled-cable-spool)</li></ol></li><li>[Usage](#usage)</li></ol></li><li>[Data](#data)<ol><li>[Itemstack Data](#itemstack-data)</li></ol></li><li>[History](#history)</li></ol>
+| <ol><li>[Obtaining](#obtaining)<ol><li>[Crafting Recipes](#crafting-recipes)<ol><li>[Redwire Spool](#redwire-spool)</li><li>[Bundled Cable Spool](#bundled-cable-spool)</li></ol></li></ol></li><li>[Usage](#usage)</li><li>[Data](#data)<ol><li>[Itemstack Data](#itemstack-data)</li></ol></li><li>[History](#history)</li></ol>
 
 ## Obtaining
 
