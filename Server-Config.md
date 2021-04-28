@@ -6,7 +6,7 @@ The following parameters are configurable:
 
 | Parameter | Type | Default Value | Description
 | --- | - | - | -
-| Maximum Plinth Connection Range | Non-Negative Float | 32.0 | Maximum connection range (in block units) for blocks can be connected by [Wire Spools](https://github.com/Commoble/morered/wiki/Wire-Spools)
+| max_wire_plinth_connection_range | Non-Negative Float | 32.0 | Maximum connection range (in block units) for blocks can be connected by [Wire Spools](https://github.com/Commoble/morered/wiki/Wire-Spools)
 
 The default config file is as follows:
 
