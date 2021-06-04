@@ -1,4 +1,4 @@
-The Bitwise AND Gate is two-input, single-output bitwise logic block, applying the AND operator to individual channels of bundled cable signals.
+The Bitwise AND Gate is a two-input, single-output bitwise logic block, applying the AND operator to individual channels of bundled cable signals.
 
 ![Bitwise AND Gate](https://cubicinterpolation.net/images/morered/bitwise_and_gate.png)
 
