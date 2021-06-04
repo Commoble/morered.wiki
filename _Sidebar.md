@@ -1,6 +1,12 @@
 # Mod Content
 * Blocks
   * [AND Gate](https://github.com/Commoble/morered/wiki/AND-Gate)
+  * [Bitwise AND Gate](https://github.com/Commoble/morered/wiki/Bitwise-AND-Gate)
+  * [Bitwise Diode](https://github.com/Commoble/morered/wiki/Bitwise-Diode)
+  * [Bitwise NOT Gate](https://github.com/Commoble/morered/wiki/Bitwise-NOT-Gate)
+  * [Bitwise OR Gate](https://github.com/Commoble/morered/wiki/Bitwise-OR-Gate)
+  * [Bitwise XNOR Gate](https://github.com/Commoble/morered/wiki/Bitwise-XNOR-Gate)
+  * [Bitwise XOR Gate](https://github.com/Commoble/morered/wiki/Bitwise-XOR-Gate)
   * [Bundled Cable Post](https://github.com/Commoble/morered/wiki/Bundled-Cable-Posts)
   * [Bundled Cable Relay Plate](https://github.com/Commoble/morered/wiki/Bundled-Cable-Posts)
   * [Bundled Network Cable](https://github.com/Commoble/morered/wiki/Bundled-Network-Cable)
