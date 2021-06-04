@@ -169,4 +169,5 @@ Bundled Network Cables use power values in a range of [0,31], effectively lettin
 ## History
 | Version | Changelog
 | --- | -
+| 1.16.5-2.1.1.0 | Fixed a bug where bundled cable blockentities would be loaded in an incorrect power state
 | 1.16.5-2.1.0.0 | Added to game
