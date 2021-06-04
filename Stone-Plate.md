@@ -4,7 +4,7 @@ Stone Plates are primarily used as ingredients for making logic gates; they can 
 
 | Contents
 | ---
-| <ol><li>[Obtaining](#obtaining)<ol><li>[Crafting Recipes](#crafting-recipes)</li></ol></li><li>[Usage](#usage)<ol><li>[Crafting Ingredient](#crafting-ingredient)<ol><li>[AND Gate](#and-gate)</li><li>[Bundled Cable Relay Plate](#bundled-cable-relay-plate)</li><li>[Diode](#diode)</li><li>[Gatecrafting Plinth](#gatecrafting-plinth)</li><li>[Latch](#latch)</li><li>[Multiplexer](#multiplexer)</li><li>[NAND Gate](#nand-gate)</li><li>[NOR Gate](#nor-gate)</li><li>[NOT Gate](#not-gate)</li><li>[OR Gate](#or-gate)</li><li>[Redwire Post Plate](#redwire-post-plate)</li><li>[Redwire Post Relay Plate](#redwire-post-relay-plate)</li><li>[Two Input AND Gate](#two-input-and-gate)</li><li>[Two Input NAND Gate](#two-input-nand-gate)</li><li>[XNOR Gate](#xnor-gate)</li><li>[XOR Gate](#xor-gate)</li></ol></li></ol></li><li>[Data](#data)</li><li>[History](#history)</li></ol>
+| <ol><li>[Obtaining](#obtaining)<ol><li>[Crafting Recipes](#crafting-recipes)</li></ol></li><li>[Usage](#usage)<ol><li>[Crafting Ingredient](#crafting-ingredient)<ol><li>[AND Gate](#and-gate)</li><li>[Bitwise AND Gate](#bitwise-and-gate)</li><li>[Bitwise Diode](#bitwise-diode)</li><li>[Bitwise NOT Gate](#bitwise-not-gate)</li><li>[Bitwise OR Gate](#bitwise-or-gate)</li><li>[Bitwise XNOR Gate](#bitwise-xnor-gate)</li><li>[Bitwise XOR Gate](#bitwise-xor-gate)</li><li>[Bundled Cable Relay Plate](#bundled-cable-relay-plate)</li><li>[Diode](#diode)</li><li>[Gatecrafting Plinth](#gatecrafting-plinth)</li><li>[Latch](#latch)</li><li>[Multiplexer](#multiplexer)</li><li>[NAND Gate](#nand-gate)</li><li>[NOR Gate](#nor-gate)</li><li>[NOT Gate](#not-gate)</li><li>[OR Gate](#or-gate)</li><li>[Redwire Post Plate](#redwire-post-plate)</li><li>[Redwire Post Relay Plate](#redwire-post-relay-plate)</li><li>[Two Input AND Gate](#two-input-and-gate)</li><li>[Two Input NAND Gate](#two-input-nand-gate)</li><li>[XNOR Gate](#xnor-gate)</li><li>[XOR Gate](#xor-gate)</li></ol></li></ol></li><li>[Data](#data)</li><li>[History](#history)</li></ol>
 
 ## Obtaining
 
@@ -25,6 +25,36 @@ Stone Plates are primarily used as ingredients for making logic gates; they can 
 | --- | - | - | -
 | Shaped Crafting | <ul><li>4x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>4x [Redstone Torch](https://minecraft.gamepedia.com/Redstone_Torch)</li><li>1x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [AND Gate](https://github.com/Commoble/morered/wiki/AND-Gate) | ![Shaped Crafting Recipe for AND Gates](https://cubicinterpolation.net/images/morered/recipes/and_gate_recipe.png)
 | [Gatecrafting](https://github.com/Commoble/morered/wiki/Gatecrafting-Plinth) | <ul><li>1x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>5x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [AND Gate](https://github.com/Commoble/morered/wiki/AND-Gate) | ![Gatecrafting Recipe for AND Gates](https://cubicinterpolation.net/images/morered/recipes/and_gate_from_gatecrafting.png)
+
+#### Bitwise AND Gate
+| Recipe Type | Ingredients | Output | Example
+| --- | - | - | -
+| [Gatecrafting](https://github.com/Commoble/morered/wiki/Gatecrafting-Plinth) | <ul><li>2x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>1x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Nether Quartz](https://minecraft.gamepedia.com/Nether_Quartz)</li></ul> | 1x [Bitwise AND Gate](https://github.com/Commoble/morered/wiki/Bitwise-AND-Gate) | ![Gatecrafting Recipe for Bitwise AND Gates](https://cubicinterpolation.net/images/morered/recipes/bitwise_and_gate_from_gatecrafting.png)
+
+#### Bitwise Diode
+| Recipe Type | Ingredients | Output | Example
+| --- | - | - | -
+| [Gatecrafting](https://github.com/Commoble/morered/wiki/Gatecrafting-Plinth) | <ul><li>2x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>1x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Nether Quartz](https://minecraft.gamepedia.com/Nether_Quartz)</li></ul> | 1x [Bitwise Diode](https://github.com/Commoble/morered/wiki/Bitwise-Diode) | ![Gatecrafting Recipe for Bitwise Diodes](https://cubicinterpolation.net/images/morered/recipes/bitwise_diode_from_gatecrafting.png)
+
+#### Bitwise NOT Gate
+| Recipe Type | Ingredients | Output | Example
+| --- | - | - | -
+| [Gatecrafting](https://github.com/Commoble/morered/wiki/Gatecrafting-Plinth) | <ul><li>2x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>1x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Nether Quartz](https://minecraft.gamepedia.com/Nether_Quartz)</li></ul> | 1x [Bitwise NOT Gate](https://github.com/Commoble/morered/wiki/Bitwise-NOT-Gate) | ![Gatecrafting Recipe for Bitwise NOT Gates](https://cubicinterpolation.net/images/morered/recipes/bitwise_not_gate_from_gatecrafting.png)
+
+#### Bitwise OR Gate
+| Recipe Type | Ingredients | Output | Example
+| --- | - | - | -
+| [Gatecrafting](https://github.com/Commoble/morered/wiki/Gatecrafting-Plinth) | <ul><li>2x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>1x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Nether Quartz](https://minecraft.gamepedia.com/Nether_Quartz)</li></ul> | 1x [Bitwise OR Gate](https://github.com/Commoble/morered/wiki/Bitwise-OR-Gate) | ![Gatecrafting Recipe for Bitwise OR Gates](https://cubicinterpolation.net/images/morered/recipes/bitwise_or_gate_from_gatecrafting.png)
+
+#### Bitwise XNOR Gate
+| Recipe Type | Ingredients | Output | Example
+| --- | - | - | -
+| [Gatecrafting](https://github.com/Commoble/morered/wiki/Gatecrafting-Plinth) | <ul><li>2x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>1x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Nether Quartz](https://minecraft.gamepedia.com/Nether_Quartz)</li></ul> | 1x [Bitwise XNOR Gate](https://github.com/Commoble/morered/wiki/Bitwise-XNOR-Gate) | ![Gatecrafting Recipe for Bitwise XNOR Gates](https://cubicinterpolation.net/images/morered/recipes/bitwise_xnor_gate_from_gatecrafting.png)
+
+#### Bitwise XOR Gate
+| Recipe Type | Ingredients | Output | Example
+| --- | - | - | -
+| [Gatecrafting](https://github.com/Commoble/morered/wiki/Gatecrafting-Plinth) | <ul><li>2x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>1x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Nether Quartz](https://minecraft.gamepedia.com/Nether_Quartz)</li></ul> | 1x [Bitwise XOR Gate](https://github.com/Commoble/morered/wiki/Bitwise-XOR-Gate) | ![Gatecrafting Recipe for Bitwise XOR Gates](https://cubicinterpolation.net/images/morered/recipes/bitwise_xor_gate_from_gatecrafting.png)
 
 #### Bundled Cable Relay Plate
 
