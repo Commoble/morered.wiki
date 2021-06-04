@@ -20,7 +20,7 @@ The Bitwise XNOR Gate can be placed in 24 different orientations, on floors, wal
 
 When placing the block, the flat side will be placed against the face clicked by the player, and the output side will point to the edge of the clicked face nearest to where the player clicked. A transparent preview is rendered to assist with orienting the block; this can be disabled in the [Client Config](https://github.com/Commoble/morered/wiki/Client-Config) if this is undesired.
 
-Bitwise logic plates can connect to [Bundled Network Cables](https://github.com/Commoble/morered/wiki/Bundled-Network-Cable), [Colored Network Cables](https://github.com/Commoble/morered/wiki/Colored-Network-Cables), or similar blocks. For each color channel, if the Bitwise XNOR Gate is either receiving power from both inputs or not receiving power from either input, the output side will output a full-strength signal on that channel (equivalent to an EQUALS operator on binary input).
+Bitwise logic plates can connect to [Bundled Network Cables](https://github.com/Commoble/morered/wiki/Bundled-Network-Cable), [Colored Network Cables](https://github.com/Commoble/morered/wiki/Colored-Network-Cables), or similar blocks. For each color channel, if the Bitwise XNOR Gate is either receiving power from both inputs or not receiving power from either input, the output side will output a full-strength signal on that channel (equivalent to an == (EQUALS) operator on binary input).
 
 ![Bitwise XNOR Gate with input combinations](https://cubicinterpolation.net/images/morered/bitwise_xnor_gate_combinations.png)
 
