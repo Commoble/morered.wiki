@@ -15,6 +15,7 @@
   * [Hexidecrubrometer](https://github.com/Commoble/morered/wiki/Hexidecrubrometer)
   * [Latch](https://github.com/Commoble/morered/wiki/Latch)
   * [Multiplexer](https://github.com/Commoble/morered/wiki/Multiplexer)
+  * [Pulse Gate](https://github.com/Commoble/morered/wiki/Pulse-Gate)
   * [NAND-Gate](https://github.com/Commoble/morered/wiki/NAND-Gate)
   * [NOR Gate](https://github.com/Commoble/morered/wiki/NOR-Gate)
   * [NOT Gate](https://github.com/Commoble/morered/wiki/NOT-Gate)
