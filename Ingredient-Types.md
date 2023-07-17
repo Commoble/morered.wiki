@@ -16,9 +16,9 @@ Where
 * `"tag"` is a namespaced item tag ID, e.g. "minecraft:planks"
 * `"count"` is the stack size of the Ingredient's matching itemstacks
 
-Examples of this can be found in many of More Red's recipes, such as [and_gate_from_gatecrafting](https://github.com/Commoble/morered/blob/1.16.5/src/main/resources/data/morered/recipes/and_gate_from_gatecrafting.json).
+Examples of this can be found in many of More Red's recipes, such as [and_gate_from_soldering](https://github.com/Commoble/morered/blob/1.16.5/src/main/resources/data/morered/recipes/and_gate_from_soldering.json).
 
-This Ingredient is represented as a collection of itemstacks -- one for each Item belonging to the specified tag -- each with the given stack size. This Ingredient is primarily designed for [gatecrafting](https://github.com/Commoble/morered/wiki/Recipe-Types#gatecrafting) recipes used by the [Gatecrafting Plinth](https://github.com/Commoble/morered/wiki/Gatecrafting-Plinth), though the tag stack ingredient is theoretically useable by any recipe type that supports ingredients with multiple matching itemstacks with counts greater than 1.
+This Ingredient is represented as a collection of itemstacks -- one for each Item belonging to the specified tag -- each with the given stack size. This Ingredient is primarily designed for [soldering](https://github.com/Commoble/morered/wiki/Recipe-Types#soldering) recipes used by the [Soldering Table](https://github.com/Commoble/morered/wiki/Soldering-Table), though the tag stack ingredient is theoretically useable by any recipe type that supports ingredients with multiple matching itemstacks with counts greater than 1.
 
 ## History
 

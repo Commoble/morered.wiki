@@ -12,7 +12,7 @@ The Bitwise XNOR Gate is a two-input, single-output bitwise logic block, applyin
 
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
-| [Gatecrafting](https://github.com/Commoble/morered/wiki/Gatecrafting-Plinth) | <ul><li>2x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>1x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Nether Quartz](https://minecraft.gamepedia.com/Nether_Quartz)</li></ul> | 1x [Bitwise XNOR Gate](https://github.com/Commoble/morered/wiki/Bitwise-XNOR-Gate) | ![Gatecrafting Recipe for Bitwise XNOR Gates](https://cubicinterpolation.net/images/morered/recipes/bitwise_xnor_gate_from_gatecrafting.png)
+| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>2x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>1x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Nether Quartz](https://minecraft.gamepedia.com/Nether_Quartz)</li></ul> | 1x [Bitwise XNOR Gate](https://github.com/Commoble/morered/wiki/Bitwise-XNOR-Gate) | ![Soldering Recipe for Bitwise XNOR Gates](https://cubicinterpolation.net/images/morered/recipes/bitwise_xnor_gate_from_gatecrafting.png)
 
 ## Usage
 

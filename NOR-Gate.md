@@ -13,7 +13,7 @@ The NOR Gate is a block that outputs maximum-strength redstone power from its ou
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
 | Shaped Crafting | <ul><li>4x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>4x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Redstone Torch](https://minecraft.gamepedia.com/Redstone_Torch)</li></ul> | 1x [NOR Gate](https://github.com/Commoble/morered/wiki/NOR-Gate) | ![Shaped Crafting Recipe for NOR Gates](https://cubicinterpolation.net/images/morered/recipes/nor_gate_recipe.png)
-| [Gatecrafting](https://github.com/Commoble/morered/wiki/Gatecrafting-Plinth) | <ul><li>1x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>2x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [NOR Gate](https://github.com/Commoble/morered/wiki/NOR-Gate) | ![Gatecrafting Recipe for NOR Gates](https://cubicinterpolation.net/images/morered/recipes/nor_gate_from_gatecrafting.png)
+| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>1x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>2x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [NOR Gate](https://github.com/Commoble/morered/wiki/NOR-Gate) | ![Soldering Recipe for NOR Gates](https://cubicinterpolation.net/images/morered/recipes/nor_gate_from_gatecrafting.png)
 
 ## Usage
 

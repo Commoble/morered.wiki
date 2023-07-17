@@ -12,7 +12,7 @@ The Hexidecrubrometer is a block that displays the amount of redstone power bein
 
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
-| [Gatecrafting](https://github.com/Commoble/morered/wiki/Gatecrafting-Plinth) | <ul><li>8x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>9x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>4x [Nether Quartz](https://minecraft.gamepedia.com/Nether_Quartz)</li></ul> | 1x Hexidecrubrometer | ![Hexidecrubrometer Recipe](https://cubicinterpolation.net/images/morered/recipes/hexidecrubrometer_recipe.png)
+| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>8x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>9x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>4x [Nether Quartz](https://minecraft.gamepedia.com/Nether_Quartz)</li></ul> | 1x Hexidecrubrometer | ![Hexidecrubrometer Recipe](https://cubicinterpolation.net/images/morered/recipes/hexidecrubrometer_recipe.png)
 
 ## Usage
 

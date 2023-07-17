@@ -1,12 +1,12 @@
 More Red adds the following recipe serializers for use in recipe jsons.
 
-## Gatecrafting
+## Soldering
 
-Gatecrafting recipes are used by the [Gatecrafting Plinth](https://github.com/Commoble/morered/wiki/Gatecrafting-Plinth). Gatecrafting recipe jsons have the following json format:
+Soldering recipes are used by the [Soldering Table](https://github.com/Commoble/morered/wiki/Soldering-Table). Soldering recipe jsons have the following json format:
 
 ```json
 {
-	"type": "morered:gatecrafting",
+	"type": "morered:soldering",
 	"ingredients":
 	[
 		{ <ingredient> },
@@ -30,14 +30,15 @@ Where:
  * `"count"` is the stack size of the crafting result itemstack; it defaults to 1 if not specified
  * `"nbt"` is an optional NBT tag to apply to the output itemstack; it is ignored if not specified
 
-Numerous examples of gatecrafting recipe jsons can found in More Red's data files, such as [and_gate_from_gatecrafting](https://github.com/Commoble/morered/blob/1.16.5/src/main/resources/data/morered/recipes/and_gate_from_gatecrafting.json).
+Numerous examples of soldering recipe jsons can found in More Red's data files, such as [and_gate_from_soldering](https://github.com/Commoble/morered/blob/main/src/main/resources/data/morered/recipes/and_gate_from_soldering.json).
 
 If an ingredient in the ingredient list specifies matching stacks with stack sizes greater than 1, then that amount of that ingredient will be required to craft the result.
 
-Gatecrafting recipes currently only support up to at most nine ingredients per recipe.
+Soldering recipes currently only support up to at most nine ingredients per recipe.
 
 ## History
 
 | Version | Changelog
 |---|-
+| 4.0.0.0 | The gatecrafting_plinth block has been renamed to soldering_table. The gatecrafting recipe type has been renamed to soldering. Gatecrafting recipe files have been renamed accordingly.
 | 1.0.0.0 | Added gatecrafting recipes to game

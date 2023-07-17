@@ -13,7 +13,7 @@ The Multiplexer is a block with three sides capable of receiving redstone input 
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
 | Shaped Crafting | <ul><li>4x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>4x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li></ul> | 1x [Multiplexer](https://github.com/Commoble/morered/wiki/Multiplexer) | ![Shaped Crafting Recipe for Multiplexers](https://cubicinterpolation.net/images/morered/recipes/multiplexer_recipe.png)
-| [Gatecrafting](https://github.com/Commoble/morered/wiki/Gatecrafting-Plinth) | <ul><li>1x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>1x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li></ul> | 1x [Multiplexer](https://github.com/Commoble/morered/wiki/Multiplexer) | ![Gatecrafting Recipe for Multiplexers](https://cubicinterpolation.net/images/morered/recipes/multiplexer_from_gatecrafting.png)
+| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>1x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>1x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li></ul> | 1x [Multiplexer](https://github.com/Commoble/morered/wiki/Multiplexer) | ![Soldering Recipe for Multiplexers](https://cubicinterpolation.net/images/morered/recipes/multiplexer_from_gatecrafting.png)
 
 ## Usage
 

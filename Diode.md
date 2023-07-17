@@ -13,7 +13,7 @@ The Diode is a block that outputs maximum-strength redstone power from its outpu
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
 | Shaped Crafting | <ul><li>3x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>2x [Redstone Torch](https://minecraft.gamepedia.com/Redstone_Torch)</li><li>1x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [Diode](https://github.com/Commoble/morered/wiki/Diode) | ![Shaped Crafting Recipe for Diodes](https://cubicinterpolation.net/images/morered/recipes/diode_recipe.png)
-| [Gatecrafting](https://github.com/Commoble/morered/wiki/Gatecrafting-Plinth) | <ul><li>1x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>3x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [Diode](https://github.com/Commoble/morered/wiki/Diode) | ![Gatecrafting Recipe for Diodes](https://cubicinterpolation.net/images/morered/recipes/diode_from_gatecrafting.png)
+| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>1x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>3x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [Diode](https://github.com/Commoble/morered/wiki/Diode) | ![Soldering Recipe for Diodes](https://cubicinterpolation.net/images/morered/recipes/diode_from_gatecrafting.png)
 
 ## Usage
 

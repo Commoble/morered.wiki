@@ -13,7 +13,7 @@ The XOR Gate is a block that outputs maximum-strength redstone power from its ou
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
 | Shaped Crafting | <ul><li>5x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>3x [Redstone Torch](https://minecraft.gamepedia.com/Redstone_Torch)</li><li>1x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [XOR Gate](https://github.com/Commoble/morered/wiki/XOR-Gate) | ![Shaped Crafting Recipe for XOR Gates](https://cubicinterpolation.net/images/morered/recipes/xor_gate_recipe.png)
-| [Gatecrafting](https://github.com/Commoble/morered/wiki/Gatecrafting-Plinth) | <ul><li>1x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>4x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [XOR Gate](https://github.com/Commoble/morered/wiki/XOR-Gate) | ![Gatecrafting Recipe for XOR Gates](https://cubicinterpolation.net/images/morered/recipes/xor_gate_from_gatecrafting.png)
+| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>1x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>4x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [XOR Gate](https://github.com/Commoble/morered/wiki/XOR-Gate) | ![Soldering Recipe for XOR Gates](https://cubicinterpolation.net/images/morered/recipes/xor_gate_from_gatecrafting.png)
 
 ## Usage
 

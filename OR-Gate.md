@@ -13,7 +13,7 @@ The OR Gate is a block that outputs maximum-strength redstone power from its out
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
 | Shaped Crafting | <ul><li>4x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>3x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>2x [Redstone Torch](https://minecraft.gamepedia.com/Redstone_Torch)</li></ul> | 1x [OR Gate](https://github.com/Commoble/morered/wiki/OR-Gate) | ![Shaped Crafting Recipe for OR Gates](https://cubicinterpolation.net/images/morered/recipes/or_gate_recipe.png)
-| [Gatecrafting](https://github.com/Commoble/morered/wiki/Gatecrafting-Plinth) | <ul><li>1x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>3x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [OR Gate](https://github.com/Commoble/morered/wiki/OR-Gate) | ![Gatecrafting Recipe for OR Gates](https://cubicinterpolation.net/images/morered/recipes/or_gate_from_gatecrafting.png)
+| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>1x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>3x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [OR Gate](https://github.com/Commoble/morered/wiki/OR-Gate) | ![Soldering Recipe for OR Gates](https://cubicinterpolation.net/images/morered/recipes/or_gate_from_gatecrafting.png)
 
 ## Usage
 

@@ -13,7 +13,7 @@ The Latch is a block with an internal state that toggles when one of its input s
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
 | Shaped Crafting | <ul><li>4x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>2x [Redstone Torch](https://minecraft.gamepedia.com/Redstone_Torch)</li><li>2x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [Latch](https://github.com/Commoble/morered/wiki/Latch) | ![Shaped Crafting Recipe for Latches](https://cubicinterpolation.net/images/morered/recipes/latch_recipe.png)
-| [Gatecrafting](https://github.com/Commoble/morered/wiki/Gatecrafting-Plinth) | <ul><li>1x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>3x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [Latch](https://github.com/Commoble/morered/wiki/Latch) | ![Gatecrafting Recipe for Latches](https://cubicinterpolation.net/images/morered/recipes/latch_from_gatecrafting.png)
+| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>1x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>3x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [Latch](https://github.com/Commoble/morered/wiki/Latch) | ![Soldering Recipe for Latches](https://cubicinterpolation.net/images/morered/recipes/latch_from_gatecrafting.png)
 
 ## Usage
 

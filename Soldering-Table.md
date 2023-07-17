@@ -64,6 +64,6 @@ The scrollable panel at the left displays all soldering recipes available on the
 ## History
 | Version | Changelog
 | --- | -
-| 1.20.1-4.0.0.0 | The gatecrafting_plinth block has been renamed to soldering_table. The gatecrafting recipe type has been renamed to soldering. Gatecrafting recipe files have been renamed accordingly.
+| 1.20.1-4.0.0.0 | The gatecrafting_plinth block has been renamed to soldering_table. The gatecrafting recipe type has been renamed to soldering. Soldering recipe files have been renamed accordingly.
 | 1.16.3-2.0.0.0 | More Red recipes now use tag ingredients instead of specific items in more places
 | 1.0.0.0 | Added to game as `gatecrafting_plinth`

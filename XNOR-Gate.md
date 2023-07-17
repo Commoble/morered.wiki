@@ -13,7 +13,7 @@ The XNOR Gate is a block that outputs maximum-strength redstone power from its o
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
 | Shaped Crafting | <ul><li>5x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>5x [Redstone Torch](https://minecraft.gamepedia.com/Redstone_Torch)</li></ul> | 1x [XOR Gate](https://github.com/Commoble/morered/wiki/XNOR-Gate) | ![Shaped Crafting Recipe for XNOR Gates](https://cubicinterpolation.net/images/morered/recipes/xnor_gate_recipe.png)
-| [Gatecrafting](https://github.com/Commoble/morered/wiki/Gatecrafting-Plinth) | <ul><li>1x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>4x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [XNOR Gate](https://github.com/Commoble/morered/wiki/XNOR-Gate) | ![Gatecrafting Recipe for XNOR Gates](https://cubicinterpolation.net/images/morered/recipes/xnor_gate_from_gatecrafting.png)
+| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>1x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>4x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [XNOR Gate](https://github.com/Commoble/morered/wiki/XNOR-Gate) | ![Soldering Recipe for XNOR Gates](https://cubicinterpolation.net/images/morered/recipes/xnor_gate_from_gatecrafting.png)
 
 ## Usage
 
