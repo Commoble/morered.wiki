@@ -23,7 +23,7 @@ When placing the block, the flat side will be placed against the face clicked by
 
 ![A preview of a Diode about to be placed against a wall with the output facing up](https://cubicinterpolation.net/images/morered/diode_preview.png)
 
-While the input side of the diode is receiving power, the AND gate emits a maximum-strength redstone signal from its output side. While its input side is not receiving redstone power, no output power is emitted.
+While the input side of the diode is receiving power, the diode emits a maximum-strength redstone signal from its output side. While its input side is not receiving redstone power, no output power is emitted.
 
 ![Diodes in both input combinations](https://cubicinterpolation.net/images/morered/diode_combinations.png)
 
