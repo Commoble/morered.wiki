@@ -13,7 +13,7 @@ The AND Gate is a block that outputs maximum-strength redstone power from its ou
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
 | Shaped Crafting | <ul><li>4x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>4x [Redstone Torch](https://minecraft.gamepedia.com/Redstone_Torch)</li><li>1x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [AND Gate](https://github.com/Commoble/morered/wiki/AND-Gate) | ![Shaped Crafting Recipe for AND Gates](https://cubicinterpolation.net/images/morered/recipes/and_gate_recipe.png)
-| [Gatecrafting](https://github.com/Commoble/morered/wiki/Gatecrafting-Plinth) | <ul><li>1x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>5x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [AND Gate](https://github.com/Commoble/morered/wiki/AND-Gate) | ![Gatecrafting Recipe for AND Gates](https://cubicinterpolation.net/images/morered/recipes/and_gate_from_gatecrafting.png)
+| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>1x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>5x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [AND Gate](https://github.com/Commoble/morered/wiki/AND-Gate) | ![Soldering Recipe for AND Gates](https://cubicinterpolation.net/images/morered/recipes/and_gate_from_gatecrafting.png)
 
 ## Usage
 
