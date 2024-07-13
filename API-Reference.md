@@ -6,34 +6,24 @@ More Red adds several APIs for adding additional mod compatibility.
 
 ## Using the API
 
-Mods can use More Red's API in a dev environment by including the following in their build.gradle
+As of 1.21, neoforge mods can use More Red's API in a dev environment by including the following in their build.gradle
 
 ```
 repositories {
 	// java repo to get More Red jars from
-	maven { url "https://cubicinterpolation.net/maven/" }
+	maven { url "https://commoble.net/maven/" }
 }
 
 dependencies {
-	compileOnly fg.deobf("commoble.morered:${morered_branch}:${morered_version}:api")
-	runtimeOnly fg.deobf("commoble.morered:${morered_branch}:${morered_version}")
+	implementation "commoble.morered:${morered_branch}:${morered_version}")
 }
 ```
 
 Where
-* `${morered_branch}` is e.g. morered-1.16.5
-* `${morered_version}` is e.g. 2.1.0.0
+* `${morered_branch}` is e.g. morered-1.21
+* `${morered_version}` is e.g. 6.0.0.0
 
-You may need to add this to your run configs to use More Red in a dev environment:
-
-```
-property 'mixin.env.remapRefMap', 'true'
-property 'mixin.env.refMapRemappingFile', "${projectDir}/build/createSrgToMcp/output.srg"
-```
-
-The API is only available on branches `morered-1.16.5` or newer and versions `2.1.0.0` or newer.
-
-A debug jar is available with full sources for easier debugging, which can be used by compiling against :debug instead of :api. It is not recommended to compile against the debug jar when building production jars, as binary-breaking changes are more likely to occur with it.
+API classes are in the commoble.morered.api package and are considered stable until an increment to the first or second digit in the version number, e.g. if you compile against More Red 6.0.0.0, apis will not change until at least 6.1.0.0.
 
 Mods can have soft dependencies on More Red and avoid classloading possibly-not-present More Red classes by creating and using a proxy class:
 
@@ -84,4 +74,6 @@ If a block's wire/cable connector function returns true, then a wire or cable wi
 
 | Version | Changelog
 | --- | -
+| 1.21-6.0.0.0 | Migrated to neoforge. Dependers should no longer use fg.deobf as neoforge does not reobf mods.
+| 1.19.2? | Removed API jar, only one jar is provided
 | 1.16.5-2.1.0.0 | Added API
