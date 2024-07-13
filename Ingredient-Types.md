@@ -1,4 +1,4 @@
-More Red adds new types of Ingredient serializers for use with recipe jsons or other things that would use Ingredients.
+Hello! As of 1.21, the rest of this page is no longer accurate; tag stack ingredients no longer exist, as soldering recipes now use neoforge's Sized Ingredients. The legacy information will remain as a reference for old versions until it is updated or deleted.
 
 ## Tag Stack
 
@@ -24,4 +24,5 @@ This Ingredient is represented as a collection of itemstacks -- one for each Ite
 
 | Version | Changelog
 | --- | -
+| 1.21-6.0.0.0 | Removed tag stack ingredients
 | 1.16.3-2.0.0.0 | Added a new ingredient type: "morered:tag_stack"
