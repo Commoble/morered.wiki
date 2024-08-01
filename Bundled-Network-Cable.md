@@ -1,6 +1,6 @@
 Bundled Network Cable blocks can transmit redstone power from [Colored Network Cables](https://github.com/Commoble/morered/wiki/Colored-Network-Cables) on sixteen channels along floors, walls, and ceilings, and around corners. They can connect to [Colored Network Cables](https://github.com/Commoble/morered/wiki/Red-Alloy-Wires) and [Bundled Network Cables](https://github.com/Commoble/morered/wiki/Bundled-Network_Cables), but not to Colored Network Cables of different colors.
 
-![Bundled Network Cables](https://cubicinterpolation.net/images/morered/bundled_cables.png)
+![Bundled Network Cables](https://commoble.net/images/morered/bundled_cables.png)
 
 | Contents
 | ---
@@ -12,7 +12,7 @@ Bundled Network Cable blocks can transmit redstone power from [Colored Network C
 
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
-| Shaped Crafting | <ul><li>3x [Network Cable (any color)](https://github.com/Commoble/morered/wiki/Colored-Network-Cables)</li></ul> | 3x [Bundled Network Cable](https://github.com/Commoble/morered/wiki/Bundled-Network-Cables) | ![Bundled Network Cable Recipe](https://cubicinterpolation.net/images/morered/recipes/bundled_network_cable_recipe.png)
+| Shaped Crafting | <ul><li>3x [Network Cable (any color)](https://github.com/Commoble/morered/wiki/Colored-Network-Cables)</li></ul> | 3x [Bundled Network Cable](https://github.com/Commoble/morered/wiki/Bundled-Network-Cables) | ![Bundled Network Cable Recipe](https://commoble.net/images/morered/recipes/bundled_network_cable_recipe.png)
 
 ## Usage
 
@@ -27,53 +27,53 @@ Bundled Network Cables use power values in a range of [0,31], effectively lettin
 #### Bitwise AND Gate
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
-| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>2x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>1x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Nether Quartz](https://minecraft.gamepedia.com/Nether_Quartz)</li></ul> | 1x [Bitwise AND Gate](https://github.com/Commoble/morered/wiki/Bitwise-AND-Gate) | ![Soldering Recipe for Bitwise AND Gates](https://cubicinterpolation.net/images/morered/recipes/bitwise_and_gate_from_gatecrafting.png)
+| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>2x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>1x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Nether Quartz](https://minecraft.gamepedia.com/Nether_Quartz)</li></ul> | 1x [Bitwise AND Gate](https://github.com/Commoble/morered/wiki/Bitwise-AND-Gate) | ![Soldering Recipe for Bitwise AND Gates](https://commoble.net/images/morered/recipes/bitwise_and_gate_from_gatecrafting.png)
 
 #### Bitwise Diode
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
-| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>2x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>1x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Nether Quartz](https://minecraft.gamepedia.com/Nether_Quartz)</li></ul> | 1x [Bitwise Diode](https://github.com/Commoble/morered/wiki/Bitwise-Diode) | ![Soldering Recipe for Bitwise Diodes](https://cubicinterpolation.net/images/morered/recipes/bitwise_diode_from_gatecrafting.png)
+| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>2x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>1x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Nether Quartz](https://minecraft.gamepedia.com/Nether_Quartz)</li></ul> | 1x [Bitwise Diode](https://github.com/Commoble/morered/wiki/Bitwise-Diode) | ![Soldering Recipe for Bitwise Diodes](https://commoble.net/images/morered/recipes/bitwise_diode_from_gatecrafting.png)
 
 #### Bitwise NOT Gate
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
-| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>2x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>1x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Nether Quartz](https://minecraft.gamepedia.com/Nether_Quartz)</li></ul> | 1x [Bitwise NOT Gate](https://github.com/Commoble/morered/wiki/Bitwise-NOT-Gate) | ![Soldering Recipe for Bitwise NOT Gates](https://cubicinterpolation.net/images/morered/recipes/bitwise_not_gate_from_gatecrafting.png)
+| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>2x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>1x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Nether Quartz](https://minecraft.gamepedia.com/Nether_Quartz)</li></ul> | 1x [Bitwise NOT Gate](https://github.com/Commoble/morered/wiki/Bitwise-NOT-Gate) | ![Soldering Recipe for Bitwise NOT Gates](https://commoble.net/images/morered/recipes/bitwise_not_gate_from_gatecrafting.png)
 
 #### Bitwise OR Gate
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
-| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>2x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>1x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Nether Quartz](https://minecraft.gamepedia.com/Nether_Quartz)</li></ul> | 1x [Bitwise OR Gate](https://github.com/Commoble/morered/wiki/Bitwise-OR-Gate) | ![Soldering Recipe for Bitwise OR Gates](https://cubicinterpolation.net/images/morered/recipes/bitwise_or_gate_from_gatecrafting.png)
+| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>2x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>1x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Nether Quartz](https://minecraft.gamepedia.com/Nether_Quartz)</li></ul> | 1x [Bitwise OR Gate](https://github.com/Commoble/morered/wiki/Bitwise-OR-Gate) | ![Soldering Recipe for Bitwise OR Gates](https://commoble.net/images/morered/recipes/bitwise_or_gate_from_gatecrafting.png)
 
 #### Bitwise XNOR Gate
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
-| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>2x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>1x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Nether Quartz](https://minecraft.gamepedia.com/Nether_Quartz)</li></ul> | 1x [Bitwise XNOR Gate](https://github.com/Commoble/morered/wiki/Bitwise-XNOR-Gate) | ![Soldering Recipe for Bitwise XNOR Gates](https://cubicinterpolation.net/images/morered/recipes/bitwise_xnor_gate_from_gatecrafting.png)
+| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>2x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>1x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Nether Quartz](https://minecraft.gamepedia.com/Nether_Quartz)</li></ul> | 1x [Bitwise XNOR Gate](https://github.com/Commoble/morered/wiki/Bitwise-XNOR-Gate) | ![Soldering Recipe for Bitwise XNOR Gates](https://commoble.net/images/morered/recipes/bitwise_xnor_gate_from_gatecrafting.png)
 
 #### Bitwise XOR Gate
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
-| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>2x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>1x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Nether Quartz](https://minecraft.gamepedia.com/Nether_Quartz)</li></ul> | 1x [Bitwise XOR Gate](https://github.com/Commoble/morered/wiki/Bitwise-XOR-Gate) | ![Soldering Recipe for Bitwise XOR Gates](https://cubicinterpolation.net/images/morered/recipes/bitwise_xor_gate_from_gatecrafting.png)
+| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>2x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>1x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Nether Quartz](https://minecraft.gamepedia.com/Nether_Quartz)</li></ul> | 1x [Bitwise XOR Gate](https://github.com/Commoble/morered/wiki/Bitwise-XOR-Gate) | ![Soldering Recipe for Bitwise XOR Gates](https://commoble.net/images/morered/recipes/bitwise_xor_gate_from_gatecrafting.png)
 
 #### Bundled Cable Spool
 
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
-| Shaped Crafting | <ul><li>4x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li><li>3x [Bundled Network Cable](https://github.com/Commoble/morered/wiki/Bundled-Network-Cable)</li><li>4x [Stick](https://minecraft.gamepedia.com/Stick)</li></ul> | 1x Bundled Cable Spool | ![Bundled Cable Spool Recipe](https://cubicinterpolation.net/images/morered/recipes/bundled_cable_spool_recipe.png)
+| Shaped Crafting | <ul><li>4x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li><li>3x [Bundled Network Cable](https://github.com/Commoble/morered/wiki/Bundled-Network-Cable)</li><li>4x [Stick](https://minecraft.gamepedia.com/Stick)</li></ul> | 1x Bundled Cable Spool | ![Bundled Cable Spool Recipe](https://commoble.net/images/morered/recipes/bundled_cable_spool_recipe.png)
 
 
 #### Bundled Cable Post
 
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
-| Shapeless Crafting | <ul><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li><li>1x [Bundled Cable](https://github.com/Commoble/morered/wiki/Bundled-Cable)</li></ul> | 1x [Bundled Cable Post](https://github.com/Commoble/morered/wiki/Bundled-Cable-Posts) | ![Shapeless Crafting Recipe for Bundled Cable Posts](https://cubicinterpolation.net/images/morered/recipes/bundled_cable_post_recipe.png)
-| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li><li>1x [Bundled Cable](https://github.com/Commoble/morered/wiki/Bundled-Cable)</li></ul> | 1x [Bundled Cable Post](https://github.com/Commoble/morered/wiki/Bundled-Cable-Posts) | ![Soldering Recipe for Bundled Cable Posts](https://cubicinterpolation.net/images/morered/recipes/bundled_cable_post_from_gatecrafting.png)
+| Shapeless Crafting | <ul><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li><li>1x [Bundled Cable](https://github.com/Commoble/morered/wiki/Bundled-Cable)</li></ul> | 1x [Bundled Cable Post](https://github.com/Commoble/morered/wiki/Bundled-Cable-Posts) | ![Shapeless Crafting Recipe for Bundled Cable Posts](https://commoble.net/images/morered/recipes/bundled_cable_post_recipe.png)
+| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li><li>1x [Bundled Cable](https://github.com/Commoble/morered/wiki/Bundled-Cable)</li></ul> | 1x [Bundled Cable Post](https://github.com/Commoble/morered/wiki/Bundled-Cable-Posts) | ![Soldering Recipe for Bundled Cable Posts](https://commoble.net/images/morered/recipes/bundled_cable_post_from_gatecrafting.png)
 
 #### Bundled Cable Relay Plate
 
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
-| Shaped Crafting | <ul><li>3x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>3x [Bundled Network Cable](https://github.com/Commoble/morered/wiki/Bundled-Network-Cable)</li><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li></ul> | 1x [Bundled Cable Relay Plate](https://github.com/Commoble/morered/wiki/Bundled-Cable-Posts) | ![Shaped Crafting Recipe for Bundled Cable Relay Plates](https://cubicinterpolation.net/images/morered/recipes/bundled_cable_relay_plate_recipe.png)
-| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>2x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li><li>1x [Bundled Network Cable](https://github.com/Commoble/morered/wiki/Bundled-Network-Cable)</li></ul> | 1x [Bundled Cable Relay Plate](https://github.com/Commoble/morered/wiki/Bundled-Cable-Posts) | ![Soldering Recipe for Bundled Cable Relay Plates](https://cubicinterpolation.net/images/morered/recipes/bundled_cable_relay_plate_from_gatecrafting.png)
+| Shaped Crafting | <ul><li>3x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>3x [Bundled Network Cable](https://github.com/Commoble/morered/wiki/Bundled-Network-Cable)</li><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li></ul> | 1x [Bundled Cable Relay Plate](https://github.com/Commoble/morered/wiki/Bundled-Cable-Posts) | ![Shaped Crafting Recipe for Bundled Cable Relay Plates](https://commoble.net/images/morered/recipes/bundled_cable_relay_plate_recipe.png)
+| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>2x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li><li>1x [Bundled Network Cable](https://github.com/Commoble/morered/wiki/Bundled-Network-Cable)</li></ul> | 1x [Bundled Cable Relay Plate](https://github.com/Commoble/morered/wiki/Bundled-Cable-Posts) | ![Soldering Recipe for Bundled Cable Relay Plates](https://commoble.net/images/morered/recipes/bundled_cable_relay_plate_from_gatecrafting.png)
 
 ## Data
 

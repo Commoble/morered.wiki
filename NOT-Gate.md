@@ -1,6 +1,6 @@
 The NOT Gate is a block that outputs maximum-strength redstone power from its output side while its input side is not receiving power.
 
-![Diode](https://cubicinterpolation.net/images/morered/not_gate.png)
+![Diode](https://commoble.net/images/morered/not_gate.png)
 
 | Contents
 | ---
@@ -12,8 +12,8 @@ The NOT Gate is a block that outputs maximum-strength redstone power from its ou
 
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
-| Shaped Crafting | <ul><li>3x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>2x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Redstone Torch](https://minecraft.gamepedia.com/Redstone_Torch)</li></ul> | 1x [NOT Gate](https://github.com/Commoble/morered/wiki/NOT-Gate) | ![Shaped Crafting Recipe for NOT Gates](https://cubicinterpolation.net/images/morered/recipes/not_gate_recipe.png)
-| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>1x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>2x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [NOT Gate](https://github.com/Commoble/morered/wiki/NOT-Gate) | ![Soldering Recipe for NOT Gates](https://cubicinterpolation.net/images/morered/recipes/not_gate_from_gatecrafting.png)
+| Shaped Crafting | <ul><li>3x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>2x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Redstone Torch](https://minecraft.gamepedia.com/Redstone_Torch)</li></ul> | 1x [NOT Gate](https://github.com/Commoble/morered/wiki/NOT-Gate) | ![Shaped Crafting Recipe for NOT Gates](https://commoble.net/images/morered/recipes/not_gate_recipe.png)
+| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>1x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>2x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [NOT Gate](https://github.com/Commoble/morered/wiki/NOT-Gate) | ![Soldering Recipe for NOT Gates](https://commoble.net/images/morered/recipes/not_gate_from_gatecrafting.png)
 
 ## Usage
 
@@ -21,11 +21,11 @@ The Not Gate can be placed in 24 different orientations, on floors, walls, and c
 
 When placing the block, the flat side will be placed against the face clicked by the player, and the output side will point to the edge of the clicked face nearest to where the player clicked. A transparent preview is rendered to assist with orienting the block; this can be disabled in the [Client Config](https://github.com/Commoble/morered/wiki/Client-Config) if this is undesired.
 
-![A preview of a Not Gate about to be placed against a wall with the output facing up](https://cubicinterpolation.net/images/morered/not_gate_preview.png)
+![A preview of a Not Gate about to be placed against a wall with the output facing up](https://commoble.net/images/morered/not_gate_preview.png)
 
 While the input side of the NOT Gate is not receiving power, the NOT Gate emits a maximum-strength redstone signal from its output side; if the input side is powered, then the NOT Gate does not output power.
 
-![NOT Gates in both input combinations](https://cubicinterpolation.net/images/morered/not_gate_combinations.png)
+![NOT Gates in both input combinations](https://commoble.net/images/morered/not_gate_combinations.png)
 
 ## Data
 

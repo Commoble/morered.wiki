@@ -1,6 +1,6 @@
 The Diode is a block that outputs maximum-strength redstone power from its output side while its input side is receiving power.
 
-![Diode](https://cubicinterpolation.net/images/morered/diode.png)
+![Diode](https://commoble.net/images/morered/diode.png)
 
 | Contents
 | ---
@@ -12,8 +12,8 @@ The Diode is a block that outputs maximum-strength redstone power from its outpu
 
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
-| Shaped Crafting | <ul><li>3x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>2x [Redstone Torch](https://minecraft.gamepedia.com/Redstone_Torch)</li><li>1x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [Diode](https://github.com/Commoble/morered/wiki/Diode) | ![Shaped Crafting Recipe for Diodes](https://cubicinterpolation.net/images/morered/recipes/diode_recipe.png)
-| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>1x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>3x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [Diode](https://github.com/Commoble/morered/wiki/Diode) | ![Soldering Recipe for Diodes](https://cubicinterpolation.net/images/morered/recipes/diode_from_gatecrafting.png)
+| Shaped Crafting | <ul><li>3x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>2x [Redstone Torch](https://minecraft.gamepedia.com/Redstone_Torch)</li><li>1x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [Diode](https://github.com/Commoble/morered/wiki/Diode) | ![Shaped Crafting Recipe for Diodes](https://commoble.net/images/morered/recipes/diode_recipe.png)
+| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>1x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>3x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [Diode](https://github.com/Commoble/morered/wiki/Diode) | ![Soldering Recipe for Diodes](https://commoble.net/images/morered/recipes/diode_from_gatecrafting.png)
 
 ## Usage
 
@@ -21,11 +21,11 @@ The Diode can be placed in 24 different orientations, on floors, walls, and ceil
 
 When placing the block, the flat side will be placed against the face clicked by the player, and the output side will point to the edge of the clicked face nearest to where the player clicked. A transparent preview is rendered to assist with orienting the block; this can be disabled in the [Client Config](https://github.com/Commoble/morered/wiki/Client-Config) if this is undesired.
 
-![A preview of a Diode about to be placed against a wall with the output facing up](https://cubicinterpolation.net/images/morered/diode_preview.png)
+![A preview of a Diode about to be placed against a wall with the output facing up](https://commoble.net/images/morered/diode_preview.png)
 
 While the input side of the diode is receiving power, the diode emits a maximum-strength redstone signal from its output side. While its input side is not receiving redstone power, no output power is emitted.
 
-![Diodes in both input combinations](https://cubicinterpolation.net/images/morered/diode_combinations.png)
+![Diodes in both input combinations](https://commoble.net/images/morered/diode_combinations.png)
 
 ## Data
 

@@ -1,6 +1,6 @@
 The Pulse Gate is a block that outputs maximum-strength redstone power from its output face for two ticks when its input face starts receiving power, then stops emitting power until you turn it off and on again.
 
-![Pulse Gate](https://cubicinterpolation.net/images/morered/pulse_gate.png)
+![Pulse Gate](https://commoble.net/images/morered/pulse_gate.png)
 
 | Contents
 | ---
@@ -12,8 +12,8 @@ The Pulse Gate is a block that outputs maximum-strength redstone power from its 
 
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
-| Shaped Crafting | <ul><li>3x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>2x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li></ul> | 1x [Pulse Gate](https://github.com/Commoble/morered/wiki/Pulse-Gate) | ![Shaped Crafting Recipe for Pulse Gates](https://cubicinterpolation.net/images/morered/recipes/pulse_gate_recipe.png)
-| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>1x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>1x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li></ul> | 1x [Pulse Gate](https://github.com/Commoble/morered/wiki/Pulse-Gate) | ![Soldering Recipe for Pulse Gates](https://cubicinterpolation.net/images/morered/recipes/pulse_gate_from_soldering.png)
+| Shaped Crafting | <ul><li>3x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>2x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li></ul> | 1x [Pulse Gate](https://github.com/Commoble/morered/wiki/Pulse-Gate) | ![Shaped Crafting Recipe for Pulse Gates](https://commoble.net/images/morered/recipes/pulse_gate_recipe.png)
+| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>1x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>1x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li></ul> | 1x [Pulse Gate](https://github.com/Commoble/morered/wiki/Pulse-Gate) | ![Soldering Recipe for Pulse Gates](https://commoble.net/images/morered/recipes/pulse_gate_from_soldering.png)
 
 ## Usage
 
@@ -21,15 +21,15 @@ The Pulse Gate can be placed in 24 different orientations, on floors, walls, and
 
 When placing the block, the flat side will be placed against the face clicked by the player, and the output side will point to the edge of the clicked face nearest to where the player clicked. A transparent preview is rendered to assist with orienting the block; this can be disabled in the [Client Config](https://github.com/Commoble/morered/wiki/Client-Config) if this is undesired.
 
-![A preview of a Pulse Gate about to be placed against a wall with the output facing up](https://cubicinterpolation.net/images/morered/pulse_gate_preview.png)
+![A preview of a Pulse Gate about to be placed against a wall with the output facing up](https://commoble.net/images/morered/pulse_gate_preview.png)
 
 While the input side of the pulse gate starts receiving power, the pulse gate enters the `powered=true` state for two ticks. After two ticks, it enters the `powered=false` state. The pulse gate will remain unpowered until the input side stops receiving power and then starts receiving power again.
 
-![Pulse Gate in its default state](https://cubicinterpolation.net/images/morered/pulse_gate_example_0.png)
+![Pulse Gate in its default state](https://commoble.net/images/morered/pulse_gate_example_0.png)
 
-![Pulse Gate immediately after receiving power](https://cubicinterpolation.net/images/morered/pulse_gate_example_1.png)
+![Pulse Gate immediately after receiving power](https://commoble.net/images/morered/pulse_gate_example_1.png)
 
-![Pulse Gate after the pulse concludes](https://cubicinterpolation.net/images/morered/pulse_gate_example_2.png)
+![Pulse Gate after the pulse concludes](https://commoble.net/images/morered/pulse_gate_example_2.png)
 
 ## Data
 

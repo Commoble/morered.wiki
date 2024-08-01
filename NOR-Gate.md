@@ -1,6 +1,6 @@
 The NOR Gate is a block that outputs maximum-strength redstone power from its output side while none of its input sides are receiving redstone power.
 
-![NOR Gate](https://cubicinterpolation.net/images/morered/nor_gate.png)
+![NOR Gate](https://commoble.net/images/morered/nor_gate.png)
 
 | Contents
 | ---
@@ -12,8 +12,8 @@ The NOR Gate is a block that outputs maximum-strength redstone power from its ou
 
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
-| Shaped Crafting | <ul><li>4x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>4x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Redstone Torch](https://minecraft.gamepedia.com/Redstone_Torch)</li></ul> | 1x [NOR Gate](https://github.com/Commoble/morered/wiki/NOR-Gate) | ![Shaped Crafting Recipe for NOR Gates](https://cubicinterpolation.net/images/morered/recipes/nor_gate_recipe.png)
-| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>1x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>2x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [NOR Gate](https://github.com/Commoble/morered/wiki/NOR-Gate) | ![Soldering Recipe for NOR Gates](https://cubicinterpolation.net/images/morered/recipes/nor_gate_from_gatecrafting.png)
+| Shaped Crafting | <ul><li>4x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>4x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Redstone Torch](https://minecraft.gamepedia.com/Redstone_Torch)</li></ul> | 1x [NOR Gate](https://github.com/Commoble/morered/wiki/NOR-Gate) | ![Shaped Crafting Recipe for NOR Gates](https://commoble.net/images/morered/recipes/nor_gate_recipe.png)
+| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>1x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>2x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [NOR Gate](https://github.com/Commoble/morered/wiki/NOR-Gate) | ![Soldering Recipe for NOR Gates](https://commoble.net/images/morered/recipes/nor_gate_from_gatecrafting.png)
 
 ## Usage
 
@@ -21,11 +21,11 @@ The NOR Gate can be placed in 24 different orientations, on floors, walls, and c
 
 When placing the block, the flat side will be placed against the face clicked by the player, and the output side will point to the edge of the clicked face nearest to where the player clicked. A transparent preview is rendered to assist with orienting the block; this can be disabled in the [Client Config](https://github.com/Commoble/morered/wiki/Client-Config) if this is undesired.
 
-![A preview of an NOR Gate about to be placed against a wall with the output facing up](https://cubicinterpolation.net/images/morered/nor_gate_preview.png)
+![A preview of an NOR Gate about to be placed against a wall with the output facing up](https://commoble.net/images/morered/nor_gate_preview.png)
 
 While none of its three input sides are receiving redstone power, the NOR Gate emits maximum-strength redstone power from its output side. If any of its three input sides are receiving redstone power, the NOR Gate emits no power.
 
-![NOR Gates in all eight input combinations](https://cubicinterpolation.net/images/morered/nor_gate_combinations.png)
+![NOR Gates in all eight input combinations](https://commoble.net/images/morered/nor_gate_combinations.png)
 
 ## Data
 

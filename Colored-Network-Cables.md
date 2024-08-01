@@ -1,6 +1,6 @@
 Colored Network Cable blocks can transmit redstone power along floors, walls, and ceilings, and around corners. They can connect to [Red Alloy Wires](https://github.com/Commoble/morered/wiki/Red-Alloy-Wire) and [Bundled Network Cables](https://github.com/Commoble/morered/wiki/Bundled-Network_Cables), but not to Colored Network Cables of different colors.
 
-![Colored Network Cables](https://cubicinterpolation.net/images/morered/colored_network_cables.png)
+![Colored Network Cables](https://commoble.net/images/morered/colored_network_cables.png)
 
 | Contents
 | ---
@@ -12,7 +12,7 @@ Colored Network Cable blocks can transmit redstone power along floors, walls, an
 
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
-| Shaped Crafting | <ul><li>8x [Red Alloy Wire](https://github.com/Commoble/morered/wiki/Red-Alloy-Wire)</li><li>1x [Wool](https://minecraft.gamepedia.com/Wool)</li></ul> | 8x [Colored Network Cable](https://github.com/Commoble/morered/wiki/Colored-Network-Cables) | ![Colored Network Cable Recipe](https://cubicinterpolation.net/images/morered/recipes/colored_network_cable_recipe.gif)
+| Shaped Crafting | <ul><li>8x [Red Alloy Wire](https://github.com/Commoble/morered/wiki/Red-Alloy-Wire)</li><li>1x [Wool](https://minecraft.gamepedia.com/Wool)</li></ul> | 8x [Colored Network Cable](https://github.com/Commoble/morered/wiki/Colored-Network-Cables) | ![Colored Network Cable Recipe](https://commoble.net/images/morered/recipes/colored_network_cable_recipe.gif)
 
 ## Usage
 
@@ -27,7 +27,7 @@ Colored Network Cables use power values in a range of [0,31], effectively lettin
 #### Bundled Network Cable
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
-| Shaped Crafting | <ul><li>3x [Network Cable (any color)](https://github.com/Commoble/morered/wiki/Colored-Network-Cables)</li></ul> | 3x [Bundled Network Cable](https://github.com/Commoble/morered/wiki/Bundled-Network-Cables) | ![Bundled Network Cable Recipe](https://cubicinterpolation.net/images/morered/recipes/bundled_network_cable_recipe.png)
+| Shaped Crafting | <ul><li>3x [Network Cable (any color)](https://github.com/Commoble/morered/wiki/Colored-Network-Cables)</li></ul> | 3x [Bundled Network Cable](https://github.com/Commoble/morered/wiki/Bundled-Network-Cables) | ![Bundled Network Cable Recipe](https://commoble.net/images/morered/recipes/bundled_network_cable_recipe.png)
 
 ## Data
 
