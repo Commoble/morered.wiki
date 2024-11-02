@@ -1,3 +1,11 @@
+This wiki contains the documentation for the 1.21.1 version of More Red!
+
+As of 1.21.3, henceforth the wiki shall be available at the [moddedmc wiki](https://moddedmc.org/en/mod/morered/docs).
+
+
+***
+
+
 More Red is a minecraft forge mod that adds numerous things related to redstone power, signals, and logic.
 
 [Built jars are available on curseforge.]( https://www.curseforge.com/minecraft/mc-mods/more-red)
