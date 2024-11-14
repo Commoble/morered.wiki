@@ -11,7 +11,7 @@ As of 1.21, neoforge mods can use More Red's API in a dev environment by includi
 ```
 repositories {
 	// java repo to get More Red jars from
-	maven { url "https://commoble.net/maven/" }
+	maven { url "https://maven.commoble.net" }
 }
 
 dependencies {
@@ -66,7 +66,7 @@ A default cable connector also exists via `MoreRedAPI.getDefaultCableConnector()
 
 If a block's wire/cable connector function returns true, then a wire or cable will be able to connect to that block orthagonally, rendering a wire model extending from a wire node to the block, and sharing power with the block. Wire/cable connectors are not required for wires to share power with a block whose face a wire node is directly attached to.
 
-| ![Wire Connectors](https://commoble.net/images/morered/wire_parts_lines.png)
+| ![Wire Connectors](https://commoble.s3.us-east-1.amazonaws.com/images/morered/wire_parts_lines.png)
 | ---
 | Four wires connecting orthagonally to redstone blocks, which use the default connector behaviour. The wires are able to connect because the redstone blocks allow redstone dust to connect to them and are sufficiently thick.
 

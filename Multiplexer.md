@@ -1,6 +1,6 @@
 The Multiplexer is a block with three sides capable of receiving redstone input and one side that may emit maximum-strength redstone power; the input side opposite to the output determines which of the other two inputs the output is.
 
-![Multiplexer](https://commoble.net/images/morered/multiplexer.png)
+![Multiplexer](https://commoble.s3.us-east-1.amazonaws.com/images/morered/multiplexer.png)
 
 | Contents
 | ---
@@ -12,8 +12,8 @@ The Multiplexer is a block with three sides capable of receiving redstone input 
 
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
-| Shaped Crafting | <ul><li>4x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>4x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li></ul> | 1x [Multiplexer](https://github.com/Commoble/morered/wiki/Multiplexer) | ![Shaped Crafting Recipe for Multiplexers](https://commoble.net/images/morered/recipes/multiplexer_recipe.png)
-| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>1x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>1x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li></ul> | 1x [Multiplexer](https://github.com/Commoble/morered/wiki/Multiplexer) | ![Soldering Recipe for Multiplexers](https://commoble.net/images/morered/recipes/multiplexer_from_gatecrafting.png)
+| Shaped Crafting | <ul><li>4x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>4x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li></ul> | 1x [Multiplexer](https://github.com/Commoble/morered/wiki/Multiplexer) | ![Shaped Crafting Recipe for Multiplexers](https://commoble.s3.us-east-1.amazonaws.com/images/morered/recipes/multiplexer_recipe.png)
+| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>1x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>1x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li></ul> | 1x [Multiplexer](https://github.com/Commoble/morered/wiki/Multiplexer) | ![Soldering Recipe for Multiplexers](https://commoble.s3.us-east-1.amazonaws.com/images/morered/recipes/multiplexer_from_gatecrafting.png)
 
 ## Usage
 
@@ -21,11 +21,11 @@ The Multiplexer can be placed in 24 different orientations, on floors, walls, an
 
 When placing the block, the flat side will be placed against the face clicked by the player, and the output side will point to the edge of the clicked face nearest to where the player clicked. A transparent preview is rendered to assist with orienting the block; this can be disabled in the [Client Config](https://github.com/Commoble/morered/wiki/Client-Config) if this is undesired.
 
-![A preview of an Multiplexer about to be placed against a wall with the output facing up](https://commoble.net/images/morered/multiplexer_preview.png)
+![A preview of an Multiplexer about to be placed against a wall with the output facing up](https://commoble.s3.us-east-1.amazonaws.com/images/morered/multiplexer_preview.png)
 
 The multiplexer has three input sides, designated A, B, and C (the sides 90, 180, and 270 degrees from the output while facing the top of the block, respectively). While input B is off, the output side emits power while side A is powered. While input B is on, the output side emits power while side C is powered.
 
-![Multiplexers in all eight input combinations](https://commoble.net/images/morered/multiplexer_combinations.png)
+![Multiplexers in all eight input combinations](https://commoble.s3.us-east-1.amazonaws.com/images/morered/multiplexer_combinations.png)
 
 ## Data
 

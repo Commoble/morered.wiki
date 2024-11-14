@@ -12,20 +12,20 @@ Wire Spools are items used to connect [Redwire Posts and Bundled Cable Posts](ht
 
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
-| Shaped Crafting | <ul><li>4x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li><li>3x [Red Alloy Wire](https://github.com/Commoble/morered/wiki/Red-Alloy-Wire)</li><li>4x [Stick](https://minecraft.gamepedia.com/Stick)</li></ul> | 1x Redwire Spool | ![Redwire Spool Recipe](https://commoble.net/images/morered/recipes/redwire_spool_recipe.png)
+| Shaped Crafting | <ul><li>4x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li><li>3x [Red Alloy Wire](https://github.com/Commoble/morered/wiki/Red-Alloy-Wire)</li><li>4x [Stick](https://minecraft.gamepedia.com/Stick)</li></ul> | 1x Redwire Spool | ![Redwire Spool Recipe](https://commoble.s3.us-east-1.amazonaws.com/images/morered/recipes/redwire_spool_recipe.png)
 
 #### Bundled Cable Spool
 
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
-| Shaped Crafting | <ul><li>4x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li><li>3x [Bundled Network Cable](https://github.com/Commoble/morered/wiki/Bundled-Network-Cable)</li><li>4x [Stick](https://minecraft.gamepedia.com/Stick)</li></ul> | 1x Bundled Cable Spool | ![Bundled Cable Spool Recipe](https://commoble.net/images/morered/recipes/bundled_cable_spool_recipe.png)
+| Shaped Crafting | <ul><li>4x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li><li>3x [Bundled Network Cable](https://github.com/Commoble/morered/wiki/Bundled-Network-Cable)</li><li>4x [Stick](https://minecraft.gamepedia.com/Stick)</li></ul> | 1x Bundled Cable Spool | ![Bundled Cable Spool Recipe](https://commoble.s3.us-east-1.amazonaws.com/images/morered/recipes/bundled_cable_spool_recipe.png)
 
 
 ## Usage
 
 Using a Wire Spool on a block of the appropriate type will store the block's position in the spool itemstack; using the spool on a second post block of the appropriate type will clear the itemstack's data and connect the two blocks.
 
-| ![Image of different types of post blocks attached by spools](https://www.commoble.net/images/morered/posts_attached_by_spools.png)
+| ![Image of different types of post blocks attached by spools](https://commoble.s3.us-east-1.amazonaws.com/images/morered/posts_attached_by_spools.png)
 | ---
 | [Bundled Cable Posts](https://github.com/Commoble/morered/wiki/Bundled-Cable-Posts) (left) and [Redwire Posts](https://github.com/Commoble/morered/wiki/Redwire-Posts) that have been connected by wire spools
 

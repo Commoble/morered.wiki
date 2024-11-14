@@ -1,6 +1,6 @@
 Bundled Cable Posts and Bundled Cable Relay Plates are blocks that can be connected to each other via a [Bundled Cable Spool](https://github.com/Commoble/morered/wiki/Wire-Spools) to transmit redstone power on multiple channels across long distances.
 
-| ![Bundled Cable Posts](https://www.commoble.net/images/morered/blockless_bundled_cables.png)
+| ![Bundled Cable Posts](https://commoble.s3.us-east-1.amazonaws.com/images/morered/blockless_bundled_cables.png)
 | ---
 | _Bundled Cable Posts being used with [Red Alloy Wires](https://github.com/Commoble/morered/wiki/Red-Alloy-Wire), [Colored Network Cables](https://github.com/Commoble/morered/wiki/Colored-Network-Cables), and [Bundled Cables](https://github.com/Commoble/morered/wiki/Bundled-Cable) to transmit power_
 
@@ -16,15 +16,15 @@ Bundled Cable Posts and Bundled Cable Relay Plates are blocks that can be connec
 
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
-| Shapeless Crafting | <ul><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li><li>1x [Bundled Cable](https://github.com/Commoble/morered/wiki/Bundled-Cable)</li></ul> | 1x [Bundled Cable Post](https://github.com/Commoble/morered/wiki/Bundled-Cable-Posts) | ![Shapeless Crafting Recipe for Bundled Cable Posts](https://commoble.net/images/morered/recipes/bundled_cable_post_recipe.png)
-| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li><li>1x [Bundled Cable](https://github.com/Commoble/morered/wiki/Bundled-Cable)</li></ul> | 1x [Bundled Cable Post](https://github.com/Commoble/morered/wiki/Bundled-Cable-Posts) | ![Soldering Recipe for Bundled Cable Posts](https://commoble.net/images/morered/recipes/bundled_cable_post_from_gatecrafting.png)
+| Shapeless Crafting | <ul><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li><li>1x [Bundled Cable](https://github.com/Commoble/morered/wiki/Bundled-Cable)</li></ul> | 1x [Bundled Cable Post](https://github.com/Commoble/morered/wiki/Bundled-Cable-Posts) | ![Shapeless Crafting Recipe for Bundled Cable Posts](https://commoble.s3.us-east-1.amazonaws.com/images/morered/recipes/bundled_cable_post_recipe.png)
+| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li><li>1x [Bundled Cable](https://github.com/Commoble/morered/wiki/Bundled-Cable)</li></ul> | 1x [Bundled Cable Post](https://github.com/Commoble/morered/wiki/Bundled-Cable-Posts) | ![Soldering Recipe for Bundled Cable Posts](https://commoble.s3.us-east-1.amazonaws.com/images/morered/recipes/bundled_cable_post_from_gatecrafting.png)
 
 #### Bundled Cable Relay Plate
 
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
-| Shaped Crafting | <ul><li>3x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>3x [Bundled Network Cable](https://github.com/Commoble/morered/wiki/Bundled-Network-Cable)</li><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li></ul> | 1x [Bundled Cable Relay Plate](https://github.com/Commoble/morered/wiki/Bundled-Cable-Posts) | ![Shaped Crafting Recipe for Bundled Cable Relay Plates](https://commoble.net/images/morered/recipes/bundled_cable_relay_plate_recipe.png)
-| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>2x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li><li>1x [Bundled Network Cable](https://github.com/Commoble/morered/wiki/Bundled-Network-Cable)</li></ul> | 1x [Bundled Cable Relay Plate](https://github.com/Commoble/morered/wiki/Bundled-Cable-Posts) | ![Soldering Recipe for Bundled Cable Relay Plates](https://commoble.net/images/morered/recipes/bundled_cable_relay_plate_from_gatecrafting.png)
+| Shaped Crafting | <ul><li>3x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>3x [Bundled Network Cable](https://github.com/Commoble/morered/wiki/Bundled-Network-Cable)</li><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li></ul> | 1x [Bundled Cable Relay Plate](https://github.com/Commoble/morered/wiki/Bundled-Cable-Posts) | ![Shaped Crafting Recipe for Bundled Cable Relay Plates](https://commoble.s3.us-east-1.amazonaws.com/images/morered/recipes/bundled_cable_relay_plate_recipe.png)
+| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>2x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li><li>1x [Bundled Network Cable](https://github.com/Commoble/morered/wiki/Bundled-Network-Cable)</li></ul> | 1x [Bundled Cable Relay Plate](https://github.com/Commoble/morered/wiki/Bundled-Cable-Posts) | ![Soldering Recipe for Bundled Cable Relay Plates](https://commoble.s3.us-east-1.amazonaws.com/images/morered/recipes/bundled_cable_relay_plate_from_gatecrafting.png)
 
 ## Usage
 

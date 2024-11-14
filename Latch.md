@@ -1,6 +1,6 @@
 The Latch is a block with an internal state that toggles when one of its input sides receives power; the state of the latch determines which side must be supplied power to toggle it. The latch has two output sides, one of which (depending on the internal state) is emitting maximum-strength redstone power at any given time.
 
-![Latch](https://commoble.net/images/morered/latch.png)
+![Latch](https://commoble.s3.us-east-1.amazonaws.com/images/morered/latch.png)
 
 | Contents
 | ---
@@ -12,8 +12,8 @@ The Latch is a block with an internal state that toggles when one of its input s
 
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
-| Shaped Crafting | <ul><li>4x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>2x [Redstone Torch](https://minecraft.gamepedia.com/Redstone_Torch)</li><li>2x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [Latch](https://github.com/Commoble/morered/wiki/Latch) | ![Shaped Crafting Recipe for Latches](https://commoble.net/images/morered/recipes/latch_recipe.png)
-| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>1x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>3x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [Latch](https://github.com/Commoble/morered/wiki/Latch) | ![Soldering Recipe for Latches](https://commoble.net/images/morered/recipes/latch_from_gatecrafting.png)
+| Shaped Crafting | <ul><li>4x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>2x [Redstone Torch](https://minecraft.gamepedia.com/Redstone_Torch)</li><li>2x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [Latch](https://github.com/Commoble/morered/wiki/Latch) | ![Shaped Crafting Recipe for Latches](https://commoble.s3.us-east-1.amazonaws.com/images/morered/recipes/latch_recipe.png)
+| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>1x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>3x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [Latch](https://github.com/Commoble/morered/wiki/Latch) | ![Soldering Recipe for Latches](https://commoble.s3.us-east-1.amazonaws.com/images/morered/recipes/latch_from_gatecrafting.png)
 
 ## Usage
 
@@ -21,11 +21,11 @@ The Latch can be placed in 24 different orientations, on floors, walls, and ceil
 
 When placing the block, the flat side will be placed against the face clicked by the player, and the output side will point to the edge of the clicked face nearest to where the player clicked. A transparent preview is rendered to assist with orienting the block; this can be disabled in the [Client Config](https://github.com/Commoble/morered/wiki/Client-Config) if this is undesired.
 
-![A preview of a Latch about to be placed against a wall with the output facing up](https://commoble.net/images/morered/latch_preview.png)
+![A preview of a Latch about to be placed against a wall with the output facing up](https://commoble.s3.us-east-1.amazonaws.com/images/morered/latch_preview.png)
 
 The latch has a primary output side, a secondary output side (opposite from the primary output side), and two input sides (oriented 90 and 270 degrees from the primary output side, designated Input A and Input C). When the primary output side is off, supplying redstone power to Input A will turn the primary output on. While the primary output side is off, supplying redstone power to Input C will turn the primary output off. The secondary output side is off while the primary output is on, and on while the primary output is off. The image below shows the changes in state to a latch whose primary output points north as its inputs change (clockwise from top left).
 
-![State transformations of a Latch](https://commoble.net/images/morered/latch_combinations.png)
+![State transformations of a Latch](https://commoble.s3.us-east-1.amazonaws.com/images/morered/latch_combinations.png)
 
 ## Data
 

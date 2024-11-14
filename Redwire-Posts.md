@@ -1,6 +1,6 @@
 Redwire Posts, Redwire Post Plates, and Redwire Post Relay Plates are blocks that can be connected to each other via a [Redwire Spool](https://github.com/Commoble/morered/wiki/Wire-Spools) to transmit redstone power to each other across long distances.
 
-| ![Redwire Posts](https://www.commoble.net/images/morered/redwire_posts_lit_unlit.png)
+| ![Redwire Posts](https://commoble.s3.us-east-1.amazonaws.com/images/morered/redwire_posts_lit_unlit.png)
 | ---
 | _Lit and unlit Redwire Posts, Redwire Post Plates, and Redwire Post Relay Plates, respectively_
 
@@ -16,22 +16,22 @@ Redwire Posts, Redwire Post Plates, and Redwire Post Relay Plates are blocks tha
 
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
-| Shaped Crafting | <ul><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li><li>1x [Red Alloy Ingot](https://github.com/Commoble/morered/wiki/Red-Alloy-Ingot)</li></ul> | 1x [Redwire Post](https://github.com/Commoble/morered/wiki/Redwire-Post) | ![Shaped Crafting Recipe for Redwire Posts](https://commoble.net/images/morered/recipes/redwire_post_recipe.png)
-| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li><li>1x [Red Alloy Ingot](https://github.com/Commoble/morered/wiki/Red-Alloy-Ingot)</li></ul> | 1x [Redwire Post](https://github.com/Commoble/morered/wiki/Redwire-Post) | ![Soldering Recipe for Redwire Posts](https://commoble.net/images/morered/recipes/redwire_post_from_gatecrafting.png)
+| Shaped Crafting | <ul><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li><li>1x [Red Alloy Ingot](https://github.com/Commoble/morered/wiki/Red-Alloy-Ingot)</li></ul> | 1x [Redwire Post](https://github.com/Commoble/morered/wiki/Redwire-Post) | ![Shaped Crafting Recipe for Redwire Posts](https://commoble.s3.us-east-1.amazonaws.com/images/morered/recipes/redwire_post_recipe.png)
+| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li><li>1x [Red Alloy Ingot](https://github.com/Commoble/morered/wiki/Red-Alloy-Ingot)</li></ul> | 1x [Redwire Post](https://github.com/Commoble/morered/wiki/Redwire-Post) | ![Soldering Recipe for Redwire Posts](https://commoble.s3.us-east-1.amazonaws.com/images/morered/recipes/redwire_post_from_gatecrafting.png)
 
 #### Redwire Post Plate
 
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
-| Shaped Crafting | <ul><li>3x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li><li>1x [Red Alloy Ingot](https://github.com/Commoble/morered/wiki/Red-Alloy-Ingot)</li></ul> | 1x [Redwire Post Plate](https://github.com/Commoble/morered/wiki/Redwire-Post-Plate) | ![Shaped Crafting Recipe for Redwire Post Plates](https://commoble.net/images/morered/recipes/redwire_post_plate_recipe.png)
-| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>1x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li><li>1x [Red Alloy Ingot](https://github.com/Commoble/morered/wiki/Red-Alloy-Ingot)</li></ul> | 1x [Redwire Post Plate](https://github.com/Commoble/morered/wiki/Redwire-Post-Plate) | ![Soldering Recipe for Redwire Post Plates](https://commoble.net/images/morered/recipes/redwire_post_plate_from_gatecrafting.png)
+| Shaped Crafting | <ul><li>3x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li><li>1x [Red Alloy Ingot](https://github.com/Commoble/morered/wiki/Red-Alloy-Ingot)</li></ul> | 1x [Redwire Post Plate](https://github.com/Commoble/morered/wiki/Redwire-Post-Plate) | ![Shaped Crafting Recipe for Redwire Post Plates](https://commoble.s3.us-east-1.amazonaws.com/images/morered/recipes/redwire_post_plate_recipe.png)
+| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>1x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li><li>1x [Red Alloy Ingot](https://github.com/Commoble/morered/wiki/Red-Alloy-Ingot)</li></ul> | 1x [Redwire Post Plate](https://github.com/Commoble/morered/wiki/Redwire-Post-Plate) | ![Soldering Recipe for Redwire Post Plates](https://commoble.s3.us-east-1.amazonaws.com/images/morered/recipes/redwire_post_plate_from_gatecrafting.png)
 
 #### Redwire Post Relay Plate
 
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
-| Shaped Crafting | <ul><li>3x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>2x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li><li>1x [Red Alloy Ingot](https://github.com/Commoble/morered/wiki/Red-Alloy-Ingot)</li></ul> | 1x [Redwire Post Relay Plate](https://github.com/Commoble/morered/wiki/Redwire-Post-Relay-Plate) | ![Shaped Crafting Recipe for Redwire Post Relay Plates](https://commoble.net/images/morered/recipes/redwire_post_relay_plate_recipe.png)
-| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>1x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li><li>1x [Red Alloy Ingot](https://github.com/Commoble/morered/wiki/Red-Alloy-Ingot)</li><li>1x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [Redwire Post Relay Plate](https://github.com/Commoble/morered/wiki/Redwire-Post-Relay-Plate) | ![Soldering Recipe for Redwire Post Relay Plates](https://commoble.net/images/morered/recipes/redwire_post_relay_plate_from_gatecrafting.png)
+| Shaped Crafting | <ul><li>3x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>2x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li><li>1x [Red Alloy Ingot](https://github.com/Commoble/morered/wiki/Red-Alloy-Ingot)</li></ul> | 1x [Redwire Post Relay Plate](https://github.com/Commoble/morered/wiki/Redwire-Post-Relay-Plate) | ![Shaped Crafting Recipe for Redwire Post Relay Plates](https://commoble.s3.us-east-1.amazonaws.com/images/morered/recipes/redwire_post_relay_plate_recipe.png)
+| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>1x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li><li>1x [Red Alloy Ingot](https://github.com/Commoble/morered/wiki/Red-Alloy-Ingot)</li><li>1x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [Redwire Post Relay Plate](https://github.com/Commoble/morered/wiki/Redwire-Post-Relay-Plate) | ![Soldering Recipe for Redwire Post Relay Plates](https://commoble.s3.us-east-1.amazonaws.com/images/morered/recipes/redwire_post_relay_plate_from_gatecrafting.png)
 
 ## Usage
 
@@ -45,7 +45,7 @@ Redwire Posts emit power to and receive power from other posts they are connecte
 | Redwire Post Plate | None
 | Redwire Post Relay Plate | The four neighbors adjacent to the skinny sides of the plate
 
-| ![Different types of redwire posts connected and transmitting power](https://www.commoble.net/images/morered/redwire_posts.png)
+| ![Different types of redwire posts connected and transmitting power](https://commoble.s3.us-east-1.amazonaws.com/images/morered/redwire_posts.png)
 | ---
 | _Different types of redwire posts transmitting and receiving power_
 

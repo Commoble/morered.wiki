@@ -1,6 +1,6 @@
 The Soldering Table can be used to solder materials directly to each other, allowing for more efficient crafting of certain blocks than the crafting table; however, exotic materials are required to create it.
 
-![Image of the Soldering Table block](https://commoble.net/images/morered/gatecrafting_plinth.png)
+![Image of the Soldering Table block](https://commoble.s3.us-east-1.amazonaws.com/images/morered/gatecrafting_plinth.png)
 
 | Contents
 | ---
@@ -12,13 +12,13 @@ The Soldering Table can be used to solder materials directly to each other, allo
 
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
-| Shaped Crafting | <ul><li>3x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>4x [Red Nether Bricks](https://minecraft.gamepedia.com/Red_Nether_Bricks)</li><li>2x [Blaze Rod](https://minecraft.gamepedia.com/Blaze_Rod)</li></ul> | 1x [Soldering Table](https://github.com/Commoble/morered/wiki/Soldering Table) | ![Shaped Crafting Recipe for Soldering Tables](https://commoble.net/images/morered/recipes/gatecrafting_plinth_recipe.png)
+| Shaped Crafting | <ul><li>3x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>4x [Red Nether Bricks](https://minecraft.gamepedia.com/Red_Nether_Bricks)</li><li>2x [Blaze Rod](https://minecraft.gamepedia.com/Blaze_Rod)</li></ul> | 1x [Soldering Table](https://github.com/Commoble/morered/wiki/Soldering Table) | ![Shaped Crafting Recipe for Soldering Tables](https://commoble.s3.us-east-1.amazonaws.com/images/morered/recipes/gatecrafting_plinth_recipe.png)
 
 ## Usage
 
 Activating the Soldering Table brings up the Soldering screen:
 
-![Image of the Soldering Table screen](https://commoble.net/images/morered/gatecrafting_gui.png)
+![Image of the Soldering Table screen](https://commoble.s3.us-east-1.amazonaws.com/images/morered/gatecrafting_gui.png)
 
 The scrollable panel at the left displays all soldering recipes available on the server. Clicking a recipe button will display the recipe's output item in the right slot if the player has enough ingredients in their inventory. Clicking the output item will craft the item, picking it up and consuming the ingredients listed on the left. Shift-clicking the output slot will craft as many items as the player has the resources to create.
 

@@ -1,6 +1,6 @@
 The Bitwise XOR Gate is a two-input, single-output bitwise logic block, applying the XOR operator to individual channels of bundled cable signals.
 
-![Bitwise XOR Gate](https://commoble.net/images/morered/bitwise_xor_gate.png)
+![Bitwise XOR Gate](https://commoble.s3.us-east-1.amazonaws.com/images/morered/bitwise_xor_gate.png)
 
 | Contents
 | ---
@@ -12,7 +12,7 @@ The Bitwise XOR Gate is a two-input, single-output bitwise logic block, applying
 
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
-| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>2x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>1x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Nether Quartz](https://minecraft.gamepedia.com/Nether_Quartz)</li></ul> | 1x [Bitwise XOR Gate](https://github.com/Commoble/morered/wiki/Bitwise-XOR-Gate) | ![Soldering Recipe for Bitwise XOR Gates](https://commoble.net/images/morered/recipes/bitwise_xor_gate_from_gatecrafting.png)
+| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>2x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>1x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Nether Quartz](https://minecraft.gamepedia.com/Nether_Quartz)</li></ul> | 1x [Bitwise XOR Gate](https://github.com/Commoble/morered/wiki/Bitwise-XOR-Gate) | ![Soldering Recipe for Bitwise XOR Gates](https://commoble.s3.us-east-1.amazonaws.com/images/morered/recipes/bitwise_xor_gate_from_gatecrafting.png)
 
 ## Usage
 
@@ -22,7 +22,7 @@ When placing the block, the flat side will be placed against the face clicked by
 
 Bitwise logic plates can connect to [Bundled Network Cables](https://github.com/Commoble/morered/wiki/Bundled-Network-Cable), [Colored Network Cables](https://github.com/Commoble/morered/wiki/Colored-Network-Cables), or similar blocks. For each color channel, if the Bitwise XOR Gate is receiving power from one input on that channel (but not both inputs), the output side will output a full-strength signal on that channel (equivalent to a != (NOT EQUALS) operator on binary input).
 
-![Bitwise XOR Gate with input combinations](https://commoble.net/images/morered/bitwise_xor_gate_combinations.png)
+![Bitwise XOR Gate with input combinations](https://commoble.s3.us-east-1.amazonaws.com/images/morered/bitwise_xor_gate_combinations.png)
 
 ## Data
 

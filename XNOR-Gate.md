@@ -1,6 +1,6 @@
 The XNOR Gate is a block that outputs maximum-strength redstone power from its output side while both or neither of its input sides are receiving power.
 
-![XNOR Gate](https://commoble.net/images/morered/xnor_gate.png)
+![XNOR Gate](https://commoble.s3.us-east-1.amazonaws.com/images/morered/xnor_gate.png)
 
 | Contents
 | ---
@@ -12,8 +12,8 @@ The XNOR Gate is a block that outputs maximum-strength redstone power from its o
 
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
-| Shaped Crafting | <ul><li>5x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>5x [Redstone Torch](https://minecraft.gamepedia.com/Redstone_Torch)</li></ul> | 1x [XOR Gate](https://github.com/Commoble/morered/wiki/XNOR-Gate) | ![Shaped Crafting Recipe for XNOR Gates](https://commoble.net/images/morered/recipes/xnor_gate_recipe.png)
-| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>1x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>4x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [XNOR Gate](https://github.com/Commoble/morered/wiki/XNOR-Gate) | ![Soldering Recipe for XNOR Gates](https://commoble.net/images/morered/recipes/xnor_gate_from_gatecrafting.png)
+| Shaped Crafting | <ul><li>5x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>5x [Redstone Torch](https://minecraft.gamepedia.com/Redstone_Torch)</li></ul> | 1x [XOR Gate](https://github.com/Commoble/morered/wiki/XNOR-Gate) | ![Shaped Crafting Recipe for XNOR Gates](https://commoble.s3.us-east-1.amazonaws.com/images/morered/recipes/xnor_gate_recipe.png)
+| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>1x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>4x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [XNOR Gate](https://github.com/Commoble/morered/wiki/XNOR-Gate) | ![Soldering Recipe for XNOR Gates](https://commoble.s3.us-east-1.amazonaws.com/images/morered/recipes/xnor_gate_from_gatecrafting.png)
 
 ## Usage
 
@@ -21,11 +21,11 @@ The XNOR Gate can be placed in 24 different orientations, on floors, walls, and 
 
 When placing the block, the flat side will be placed against the face clicked by the player, and the output side will point to the edge of the clicked face nearest to where the player clicked. A transparent preview is rendered to assist with orienting the block; this can be disabled in the [Client Config](https://github.com/Commoble/morered/wiki/Client-Config) if this is undesired.
 
-![A preview of an XNOR Gate about to be placed against a wall with the output facing up](https://commoble.net/images/morered/xnor_gate_preview.png)
+![A preview of an XNOR Gate about to be placed against a wall with the output facing up](https://commoble.s3.us-east-1.amazonaws.com/images/morered/xnor_gate_preview.png)
 
 While both or neither of the XNOR Gate's input sides are receiving redstone power, the XNOR Gate outputs maximum redstone power from its output side. While one (but not both) of the inputs are receiving power, no output power is emitted.
 
-![XNOR Gates in all four input combinations](https://commoble.net/images/morered/xnor_gate_combinations.png)
+![XNOR Gates in all four input combinations](https://commoble.s3.us-east-1.amazonaws.com/images/morered/xnor_gate_combinations.png)
 
 ## Data
 

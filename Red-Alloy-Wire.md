@@ -1,6 +1,6 @@
 Red Alloy Wire blocks can transmit redstone power along floors, walls, and ceilings, and around corners.
 
-![Red Alloy Wire](https://commoble.net/images/morered/red_alloy_wire.png)
+![Red Alloy Wire](https://commoble.s3.us-east-1.amazonaws.com/images/morered/red_alloy_wire.png)
 
 | Contents
 | ---
@@ -12,7 +12,7 @@ Red Alloy Wire blocks can transmit redstone power along floors, walls, and ceili
 
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
-| Shaped Crafting | <ul><li>3x [Red Alloy Ingot](https://github.com/Commoble/morered/wiki/Red-Alloy-Ingot)</li></ul> | 12x Red Alloy Wire | ![Red Alloy Wire Crafting Recipe](https://commoble.net/images/morered/recipes/red_alloy_wire_recipe.png)
+| Shaped Crafting | <ul><li>3x [Red Alloy Ingot](https://github.com/Commoble/morered/wiki/Red-Alloy-Ingot)</li></ul> | 12x Red Alloy Wire | ![Red Alloy Wire Crafting Recipe](https://commoble.s3.us-east-1.amazonaws.com/images/morered/recipes/red_alloy_wire_recipe.png)
 
 ## Usage
 
@@ -27,12 +27,12 @@ Red Alloy Wires use power values in a range of [0,31], effectively letting them 
 #### Colored Network Cable
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
-| Shaped Crafting | <ul><li>8x [Red Alloy Wire](https://github.com/Commoble/morered/wiki/Red-Alloy-Wire)</li><li>1x [Wool](https://minecraft.gamepedia.com/Wool)</li></ul> | 8x [Colored Network Cable](https://github.com/Commoble/morered/wiki/Colored-Network-Cables) | ![Colored Network Cable Recipe](https://commoble.net/images/morered/recipes/colored_network_cable_recipe.gif)
+| Shaped Crafting | <ul><li>8x [Red Alloy Wire](https://github.com/Commoble/morered/wiki/Red-Alloy-Wire)</li><li>1x [Wool](https://minecraft.gamepedia.com/Wool)</li></ul> | 8x [Colored Network Cable](https://github.com/Commoble/morered/wiki/Colored-Network-Cables) | ![Colored Network Cable Recipe](https://commoble.s3.us-east-1.amazonaws.com/images/morered/recipes/colored_network_cable_recipe.gif)
 
 #### Redwire Spool
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
-| Shaped Crafting | <ul><li>4x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li><li>3x [Red Alloy Wire](https://github.com/Commoble/morered/wiki/Red-Alloy-Wire)</li><li>4x [Stick](https://minecraft.gamepedia.com/Stick)</li></ul> | 1x Redwire Spool | ![Redwire Spool Recipe](https://commoble.net/images/morered/recipes/redwire_spool_recipe.png)
+| Shaped Crafting | <ul><li>4x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li><li>3x [Red Alloy Wire](https://github.com/Commoble/morered/wiki/Red-Alloy-Wire)</li><li>4x [Stick](https://minecraft.gamepedia.com/Stick)</li></ul> | 1x Redwire Spool | ![Redwire Spool Recipe](https://commoble.s3.us-east-1.amazonaws.com/images/morered/recipes/redwire_spool_recipe.png)
 
 ## Data
 

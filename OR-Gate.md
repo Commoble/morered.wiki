@@ -1,6 +1,6 @@
 The OR Gate is a block that outputs maximum-strength redstone power from its output side while any of its three input sides are receiving redstone power.
 
-![OR Gate](https://commoble.net/images/morered/or_gate.png)
+![OR Gate](https://commoble.s3.us-east-1.amazonaws.com/images/morered/or_gate.png)
 
 | Contents
 | ---
@@ -12,8 +12,8 @@ The OR Gate is a block that outputs maximum-strength redstone power from its out
 
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
-| Shaped Crafting | <ul><li>4x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>3x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>2x [Redstone Torch](https://minecraft.gamepedia.com/Redstone_Torch)</li></ul> | 1x [OR Gate](https://github.com/Commoble/morered/wiki/OR-Gate) | ![Shaped Crafting Recipe for OR Gates](https://commoble.net/images/morered/recipes/or_gate_recipe.png)
-| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>1x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>3x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [OR Gate](https://github.com/Commoble/morered/wiki/OR-Gate) | ![Soldering Recipe for OR Gates](https://commoble.net/images/morered/recipes/or_gate_from_gatecrafting.png)
+| Shaped Crafting | <ul><li>4x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>3x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>2x [Redstone Torch](https://minecraft.gamepedia.com/Redstone_Torch)</li></ul> | 1x [OR Gate](https://github.com/Commoble/morered/wiki/OR-Gate) | ![Shaped Crafting Recipe for OR Gates](https://commoble.s3.us-east-1.amazonaws.com/images/morered/recipes/or_gate_recipe.png)
+| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>1x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>3x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [OR Gate](https://github.com/Commoble/morered/wiki/OR-Gate) | ![Soldering Recipe for OR Gates](https://commoble.s3.us-east-1.amazonaws.com/images/morered/recipes/or_gate_from_gatecrafting.png)
 
 ## Usage
 
@@ -21,11 +21,11 @@ The OR Gate can be placed in 24 different orientations, on floors, walls, and ce
 
 When placing the block, the flat side will be placed against the face clicked by the player, and the output side will point to the edge of the clicked face nearest to where the player clicked. A transparent preview is rendered to assist with orienting the block; this can be disabled in the [Client Config](https://github.com/Commoble/morered/wiki/Client-Config) if this is undesired.
 
-![A preview of an OR Gate about to be placed against a wall with the output facing up](https://commoble.net/images/morered/or_gate_preview.png)
+![A preview of an OR Gate about to be placed against a wall with the output facing up](https://commoble.s3.us-east-1.amazonaws.com/images/morered/or_gate_preview.png)
 
 While any of the three input sides are powered, the OR Gate outputs maximum-strength redstone power from its output side. If none of the three input sides are powered, no output power is emitted.
 
-![OR Gates in all eight input combinations](https://commoble.net/images/morered/or_gate_combinations.png)
+![OR Gates in all eight input combinations](https://commoble.s3.us-east-1.amazonaws.com/images/morered/or_gate_combinations.png)
 
 ## Data
 

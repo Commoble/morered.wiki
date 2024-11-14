@@ -10,7 +10,7 @@ More Red uses several custom tinting functions for several of its blocks.
 
 Logic plate blocks use a tinting function that tints different overlays of the model based on their blockstate properties. These blocks have three blockstate properties, `input_a`, `input_b`, and `input_c`, representing whether the given input sides (located 90, 180, and 270 degrees clockwise from the output side, respectively, while observing the top of the block) are receiving power. Logic plates with two inputs generally only use inputs A and C, while logic plates with one inputs generally only use input B.
 
-![Image identifying the sides of a logic plate](https://commoble.net/images/morered/sides.png)
+![Image identifying the sides of a logic plate](https://commoble.s3.us-east-1.amazonaws.com/images/morered/sides.png)
 
 If the tintindex of the given quad is less than 1, no tinting will be applied to the quad (-1 is the default when a tintindex is unspecified, and is never tinted; 0 is reserved for block particles, which are not tinted by this function).
 
@@ -64,7 +64,7 @@ The following blocks and items use this tinting function:
 ## Red Alloy Wire
 [Red Alloy Wires](https://github.com/Commoble/morered/wiki/Red-Alloy-Wire) tint different sections of their model to represent how much redstone power that segment of the wire is currently charged with.
 
-![Image displaying lit and unlit red alloy wire](https://commoble.net/images/morered/red_alloy_wire_lit_unlit.png)
+![Image displaying lit and unlit red alloy wire](https://commoble.s3.us-east-1.amazonaws.com/images/morered/red_alloy_wire_lit_unlit.png)
 
 As the wires' json models are used to generate many baked models in different orientations, the [Rotate Tints](https://github.com/Commoble/morered/wiki/Model-Loaders#rotate-tints) model loader is used to denote which segment of the wire the original model json's quads belong to (so that it can be determined which segment of the block entity to check the power of when tinting the block).
 
@@ -103,7 +103,7 @@ The red alloy wire's item uses the unlit `#560000` tint if the tintindex >= 0, a
 
 Redwire Posts and their items use a tinting function that applies only to tintindex 1; quads assigned tintindex 1 have their green and blue channels multiplied by 0, and their red channel multiplied by a hexidecimal color in the range `#56`, `#FF`, depending on the value of the `power` property of the rendered blockstate.
 
-![Image displaying lit and unlit redwire posts](https://commoble.net/images/morered/redwire_posts_lit_unlit.png)
+![Image displaying lit and unlit redwire posts](https://commoble.s3.us-east-1.amazonaws.com/images/morered/redwire_posts_lit_unlit.png)
 
 The following blocks use this tinting function:
 

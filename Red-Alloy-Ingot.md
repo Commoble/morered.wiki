@@ -12,13 +12,13 @@ If the [Jumbo Furnace](https://www.curseforge.com/minecraft/mc-mods/jumbo-furnac
 
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
-| Jumbo Smelting | <ul><li>4x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li></ul> | 1x Red Alloy Ingot | ![Red Alloy Ingot Jumbo Smelting Recipe](https://commoble.net/images/morered/recipes/red_alloy_ingot_from_jumbo_smelting.png)
+| Jumbo Smelting | <ul><li>4x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li></ul> | 1x Red Alloy Ingot | ![Red Alloy Ingot Jumbo Smelting Recipe](https://commoble.s3.us-east-1.amazonaws.com/images/morered/recipes/red_alloy_ingot_from_jumbo_smelting.png)
 
 If jumbo furnace is not installed, the ingots will be craftable at a crafting table instead using the following backup recipe:
 
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
-| Shapeless Crafting | <ul><li>4x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li></ul> | 1x Red Alloy Ingot | ![Red Alloy Ingot Backup Recipe](https://commoble.net/images/morered/recipes/red_alloy_ingot_recipe.png)
+| Shapeless Crafting | <ul><li>4x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li></ul> | 1x Red Alloy Ingot | ![Red Alloy Ingot Backup Recipe](https://commoble.s3.us-east-1.amazonaws.com/images/morered/recipes/red_alloy_ingot_recipe.png)
 
 In either case, copper can be used instead of iron if a mod that adds copper ingots is present.
 
@@ -31,28 +31,28 @@ In either case, copper can be used instead of iron if a mod that adds copper ing
 
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
-| Shaped Crafting | <ul><li>3x [Red Alloy Ingot](https://github.com/Commoble/morered/wiki/Red-Alloy-Ingot)</li></ul> | 1x [Red Alloy Wire](https://github.com/Commoble/morered/wiki/Red-Alloy-Wire) | ![Shaped Crafting Recipe for Red Alloy Wires](https://commoble.net/images/morered/recipes/red_alloy_wire_recipe.png)
+| Shaped Crafting | <ul><li>3x [Red Alloy Ingot](https://github.com/Commoble/morered/wiki/Red-Alloy-Ingot)</li></ul> | 1x [Red Alloy Wire](https://github.com/Commoble/morered/wiki/Red-Alloy-Wire) | ![Shaped Crafting Recipe for Red Alloy Wires](https://commoble.s3.us-east-1.amazonaws.com/images/morered/recipes/red_alloy_wire_recipe.png)
 
 #### Redwire Post
 
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
-| Shaped Crafting | <ul><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li><li>1x [Red Alloy Ingot](https://github.com/Commoble/morered/wiki/Red-Alloy-Ingot)</li></ul> | 1x [Redwire Post](https://github.com/Commoble/morered/wiki/Redwire-Post) | ![Shaped Crafting Recipe for Redwire Posts](https://commoble.net/images/morered/recipes/redwire_post_recipe.png)
-| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li><li>1x [Red Alloy Ingot](https://github.com/Commoble/morered/wiki/Red-Alloy-Ingot)</li></ul> | 1x [Redwire Post](https://github.com/Commoble/morered/wiki/Redwire-Post) | ![Soldering Recipe for Redwire Posts](https://commoble.net/images/morered/recipes/redwire_post_from_gatecrafting.png)
+| Shaped Crafting | <ul><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li><li>1x [Red Alloy Ingot](https://github.com/Commoble/morered/wiki/Red-Alloy-Ingot)</li></ul> | 1x [Redwire Post](https://github.com/Commoble/morered/wiki/Redwire-Post) | ![Shaped Crafting Recipe for Redwire Posts](https://commoble.s3.us-east-1.amazonaws.com/images/morered/recipes/redwire_post_recipe.png)
+| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li><li>1x [Red Alloy Ingot](https://github.com/Commoble/morered/wiki/Red-Alloy-Ingot)</li></ul> | 1x [Redwire Post](https://github.com/Commoble/morered/wiki/Redwire-Post) | ![Soldering Recipe for Redwire Posts](https://commoble.s3.us-east-1.amazonaws.com/images/morered/recipes/redwire_post_from_gatecrafting.png)
 
 #### Redwire Post Plate
 
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
-| Shaped Crafting | <ul><li>3x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li><li>1x [Red Alloy Ingot](https://github.com/Commoble/morered/wiki/Red-Alloy-Ingot)</li></ul> | 1x [Redwire Post Plate](https://github.com/Commoble/morered/wiki/Redwire-Post-Plate) | ![Shaped Crafting Recipe for Redwire Post Plates](https://commoble.net/images/morered/recipes/redwire_post_plate_recipe.png)
-| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>1x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li><li>1x [Red Alloy Ingot](https://github.com/Commoble/morered/wiki/Red-Alloy-Ingot)</li></ul> | 1x [Redwire Post Plate](https://github.com/Commoble/morered/wiki/Redwire-Post-Plate) | ![Soldering Recipe for Redwire Post Plates](https://commoble.net/images/morered/recipes/redwire_post_plate_from_gatecrafting.png)
+| Shaped Crafting | <ul><li>3x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li><li>1x [Red Alloy Ingot](https://github.com/Commoble/morered/wiki/Red-Alloy-Ingot)</li></ul> | 1x [Redwire Post Plate](https://github.com/Commoble/morered/wiki/Redwire-Post-Plate) | ![Shaped Crafting Recipe for Redwire Post Plates](https://commoble.s3.us-east-1.amazonaws.com/images/morered/recipes/redwire_post_plate_recipe.png)
+| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>1x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li><li>1x [Red Alloy Ingot](https://github.com/Commoble/morered/wiki/Red-Alloy-Ingot)</li></ul> | 1x [Redwire Post Plate](https://github.com/Commoble/morered/wiki/Redwire-Post-Plate) | ![Soldering Recipe for Redwire Post Plates](https://commoble.s3.us-east-1.amazonaws.com/images/morered/recipes/redwire_post_plate_from_gatecrafting.png)
 
 #### Redwire Post Relay Plate
 
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
-| Shaped Crafting | <ul><li>3x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>2x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li><li>1x [Red Alloy Ingot](https://github.com/Commoble/morered/wiki/Red-Alloy-Ingot)</li></ul> | 1x [Redwire Post Relay Plate](https://github.com/Commoble/morered/wiki/Redwire-Post-Relay-Plate) | ![Shaped Crafting Recipe for Redwire Post Relay Plates](https://commoble.net/images/morered/recipes/redwire_post_relay_plate_recipe.png)
-| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>1x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li><li>1x [Red Alloy Ingot](https://github.com/Commoble/morered/wiki/Red-Alloy-Ingot)</li><li>1x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [Redwire Post Relay Plate](https://github.com/Commoble/morered/wiki/Redwire-Post-Relay-Plate) | ![Soldering Recipe for Redwire Post Relay Plates](https://commoble.net/images/morered/recipes/redwire_post_relay_plate_from_gatecrafting.png)
+| Shaped Crafting | <ul><li>3x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>2x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li><li>1x [Red Alloy Ingot](https://github.com/Commoble/morered/wiki/Red-Alloy-Ingot)</li></ul> | 1x [Redwire Post Relay Plate](https://github.com/Commoble/morered/wiki/Redwire-Post-Relay-Plate) | ![Shaped Crafting Recipe for Redwire Post Relay Plates](https://commoble.s3.us-east-1.amazonaws.com/images/morered/recipes/redwire_post_relay_plate_recipe.png)
+| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>1x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>1x [Iron Ingot](https://minecraft.gamepedia.com/Iron_Ingot)</li><li>1x [Red Alloy Ingot](https://github.com/Commoble/morered/wiki/Red-Alloy-Ingot)</li><li>1x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [Redwire Post Relay Plate](https://github.com/Commoble/morered/wiki/Redwire-Post-Relay-Plate) | ![Soldering Recipe for Redwire Post Relay Plates](https://commoble.s3.us-east-1.amazonaws.com/images/morered/recipes/redwire_post_relay_plate_from_gatecrafting.png)
 
 ## Data
 

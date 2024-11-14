@@ -1,6 +1,6 @@
 The Hexidecrubrometer is a block that displays the amount of redstone power being supplied to its backside; the power is displayed in hexidecimal format (16 possible values, using 0-9 and A through F).
 
-![An unpowered Hexidecrubrometer, displaying 0 on its front face](https://commoble.net/images/morered/hexidecrubrometer.png)
+![An unpowered Hexidecrubrometer, displaying 0 on its front face](https://commoble.s3.us-east-1.amazonaws.com/images/morered/hexidecrubrometer.png)
 
 | Contents
 | ---
@@ -12,7 +12,7 @@ The Hexidecrubrometer is a block that displays the amount of redstone power bein
 
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
-| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>8x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>9x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>4x [Nether Quartz](https://minecraft.gamepedia.com/Nether_Quartz)</li></ul> | 1x Hexidecrubrometer | ![Hexidecrubrometer Recipe](https://commoble.net/images/morered/recipes/hexidecrubrometer_recipe.png)
+| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>8x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>9x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>4x [Nether Quartz](https://minecraft.gamepedia.com/Nether_Quartz)</li></ul> | 1x Hexidecrubrometer | ![Hexidecrubrometer Recipe](https://commoble.s3.us-east-1.amazonaws.com/images/morered/recipes/hexidecrubrometer_recipe.png)
 
 ## Usage
 
@@ -20,7 +20,7 @@ The hexidecrubrometer displays the redstone power or comparator output of the bl
 
 When the hexidecrubrometer blockitem is used to place a block into the world, the block will be placed with its display face facing toward the player.
 
-![Hexidecrubrometers being used to measure redstone power and chest fullness](https://commoble.net/images/morered/hexidecrubrometer_uses.png)
+![Hexidecrubrometers being used to measure redstone power and chest fullness](https://commoble.s3.us-east-1.amazonaws.com/images/morered/hexidecrubrometer_uses.png)
 
 ## Data
 

@@ -1,6 +1,6 @@
 The NAND Gate is a block that outputs maximum-strength redstone power from its output side unless all three of its input sides are receiving redstone power.
 
-![NAND Gate](https://commoble.net/images/morered/nand_gate.png)
+![NAND Gate](https://commoble.s3.us-east-1.amazonaws.com/images/morered/nand_gate.png)
 
 | Contents
 | ---
@@ -12,8 +12,8 @@ The NAND Gate is a block that outputs maximum-strength redstone power from its o
 
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
-| Shaped Crafting | <ul><li>4x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>3x [Redstone Torch](https://minecraft.gamepedia.com/Redstone_Torch)</li><li>2x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [NAND Gate](https://github.com/Commoble/morered/wiki/NAND-Gate) | ![Shaped Crafting Recipe for NAND Gates](https://commoble.net/images/morered/recipes/nand_gate_recipe.png)
-| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>1x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>4x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [NAND Gate](https://github.com/Commoble/morered/wiki/NAND-Gate) | ![Soldering Recipe for NAND Gates](https://commoble.net/images/morered/recipes/nand_gate_from_gatecrafting.png)
+| Shaped Crafting | <ul><li>4x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>3x [Redstone Torch](https://minecraft.gamepedia.com/Redstone_Torch)</li><li>2x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [NAND Gate](https://github.com/Commoble/morered/wiki/NAND-Gate) | ![Shaped Crafting Recipe for NAND Gates](https://commoble.s3.us-east-1.amazonaws.com/images/morered/recipes/nand_gate_recipe.png)
+| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>1x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>4x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [NAND Gate](https://github.com/Commoble/morered/wiki/NAND-Gate) | ![Soldering Recipe for NAND Gates](https://commoble.s3.us-east-1.amazonaws.com/images/morered/recipes/nand_gate_from_gatecrafting.png)
 
 ## Usage
 
@@ -21,11 +21,11 @@ The NAND Gate can be placed in 24 different orientations, on floors, walls, and 
 
 When placing the block, the flat side will be placed against the face clicked by the player, and the output side will point to the edge of the clicked face nearest to where the player clicked. A transparent preview is rendered to assist with orienting the block; this can be disabled in the [Client Config](https://github.com/Commoble/morered/wiki/Client-Config) if this is undesired.
 
-![A preview of an NAND Gate about to be placed against a wall with the output facing up](https://commoble.net/images/morered/nand_gate_preview.png)
+![A preview of an NAND Gate about to be placed against a wall with the output facing up](https://commoble.s3.us-east-1.amazonaws.com/images/morered/nand_gate_preview.png)
 
 While all three input sides of the NAND Gate are receiving redstone power, the NAND gate emits no power. Otherwise, it emits a maximum-strength redstone signal from its output side.
 
-![NAND Gates in all eight input combinations](https://commoble.net/images/morered/nand_gate_combinations.png)
+![NAND Gates in all eight input combinations](https://commoble.s3.us-east-1.amazonaws.com/images/morered/nand_gate_combinations.png)
 
 ## Data
 

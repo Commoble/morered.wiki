@@ -1,6 +1,6 @@
 The Bitwise Diode is a single-input, single-output bitwise logic block, repeating individual channels of bundled cable signals.
 
-![Bitwise Diode](https://commoble.net/images/morered/bitwise_diode.png)
+![Bitwise Diode](https://commoble.s3.us-east-1.amazonaws.com/images/morered/bitwise_diode.png)
 
 | Contents
 | ---
@@ -12,7 +12,7 @@ The Bitwise Diode is a single-input, single-output bitwise logic block, repeatin
 
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
-| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>2x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>1x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Nether Quartz](https://minecraft.gamepedia.com/Nether_Quartz)</li></ul> | 1x [Bitwise Diode](https://github.com/Commoble/morered/wiki/Bitwise-Diode) | ![Soldering Recipe for Bitwise Diodes](https://commoble.net/images/morered/recipes/bitwise_diode_from_gatecrafting.png)
+| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>2x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>1x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li><li>1x [Nether Quartz](https://minecraft.gamepedia.com/Nether_Quartz)</li></ul> | 1x [Bitwise Diode](https://github.com/Commoble/morered/wiki/Bitwise-Diode) | ![Soldering Recipe for Bitwise Diodes](https://commoble.s3.us-east-1.amazonaws.com/images/morered/recipes/bitwise_diode_from_gatecrafting.png)
 
 ## Usage
 
@@ -22,7 +22,7 @@ When placing the block, the flat side will be placed against the face clicked by
 
 Bitwise logic plates can connect to [Bundled Network Cables](https://github.com/Commoble/morered/wiki/Bundled-Network-Cable), [Colored Network Cables](https://github.com/Commoble/morered/wiki/Colored-Network-Cables), or similar blocks. For each color channel, if the Bitwise Diode is receiving power from its input side on that channel, the output side will output a full-strength signal on that channel.
 
-![Bitwise Diode with input combinations](https://commoble.net/images/morered/bitwise_diode_combinations.png)
+![Bitwise Diode with input combinations](https://commoble.s3.us-east-1.amazonaws.com/images/morered/bitwise_diode_combinations.png)
 
 ## Data
 

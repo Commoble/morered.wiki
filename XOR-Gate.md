@@ -1,6 +1,6 @@
 The XOR Gate is a block that outputs maximum-strength redstone power from its output side while one (but not both) of its input sides is receiving redstone power.
 
-![XOR Gate](https://commoble.net/images/morered/xor_gate.png)
+![XOR Gate](https://commoble.s3.us-east-1.amazonaws.com/images/morered/xor_gate.png)
 
 | Contents
 | ---
@@ -12,8 +12,8 @@ The XOR Gate is a block that outputs maximum-strength redstone power from its ou
 
 | Recipe Type | Ingredients | Output | Example
 | --- | - | - | -
-| Shaped Crafting | <ul><li>5x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>3x [Redstone Torch](https://minecraft.gamepedia.com/Redstone_Torch)</li><li>1x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [XOR Gate](https://github.com/Commoble/morered/wiki/XOR-Gate) | ![Shaped Crafting Recipe for XOR Gates](https://commoble.net/images/morered/recipes/xor_gate_recipe.png)
-| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>1x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>4x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [XOR Gate](https://github.com/Commoble/morered/wiki/XOR-Gate) | ![Soldering Recipe for XOR Gates](https://commoble.net/images/morered/recipes/xor_gate_from_gatecrafting.png)
+| Shaped Crafting | <ul><li>5x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>3x [Redstone Torch](https://minecraft.gamepedia.com/Redstone_Torch)</li><li>1x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [XOR Gate](https://github.com/Commoble/morered/wiki/XOR-Gate) | ![Shaped Crafting Recipe for XOR Gates](https://commoble.s3.us-east-1.amazonaws.com/images/morered/recipes/xor_gate_recipe.png)
+| [Soldering](https://github.com/Commoble/morered/wiki/Soldering-Table) | <ul><li>1x [Stone Plate](https://github.com/Commoble/morered/wiki/Stone-Plate)</li><li>4x [Redstone Dust](https://minecraft.gamepedia.com/Redstone_Dust)</li></ul> | 1x [XOR Gate](https://github.com/Commoble/morered/wiki/XOR-Gate) | ![Soldering Recipe for XOR Gates](https://commoble.s3.us-east-1.amazonaws.com/images/morered/recipes/xor_gate_from_gatecrafting.png)
 
 ## Usage
 
@@ -21,11 +21,11 @@ The XOR Gate can be placed in 24 different orientations, on floors, walls, and c
 
 When placing the block, the flat side will be placed against the face clicked by the player, and the output side will point to the edge of the clicked face nearest to where the player clicked. A transparent preview is rendered to assist with orienting the block; this can be disabled in the [Client Config](https://github.com/Commoble/morered/wiki/Client-Config) if this is undesired.
 
-![A preview of an XOR Gate about to be placed against a wall with the output facing up](https://commoble.net/images/morered/xor_gate_preview.png)
+![A preview of an XOR Gate about to be placed against a wall with the output facing up](https://commoble.s3.us-east-1.amazonaws.com/images/morered/xor_gate_preview.png)
 
 While one (but not both) of the XOR Gate's input sides is receiving power, the XOR Gate outputs redstone power at maximum strength. While neither or both of the input sides are powered, the XOR Gate does not output power.
 
-![XOR Gates in all four input combinations](https://commoble.net/images/morered/xor_gate_combinations.png)
+![XOR Gates in all four input combinations](https://commoble.s3.us-east-1.amazonaws.com/images/morered/xor_gate_combinations.png)
 
 ## Data
 
